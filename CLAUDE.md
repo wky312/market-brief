@@ -1,7 +1,7 @@
 # market-brief：每週市場觀點知識庫
 
 用途：定期產出類似「數位經濟基金／台灣好收益基金投資策略」的市場觀點，對象是客戶溝通。
-核心資產是 `kb/` 的主題知識庫；`weekly/` 記錄每週變化；`briefs/` 是對客戶的一頁式網頁。
+核心資產是 `kb/` 的主題知識庫；`weekly/` 記錄每週變化；`site/` 是對客戶的一頁式網站。
 
 ## 目錄
 
@@ -12,7 +12,7 @@ kb/themes/       產業與技術主題（csp-capex、ai-chip-demand、ai-financi
 kb/risks/        風險事件行事曆（calendar.md）
 kb/views.md      目前核心觀點與操作策略（一頁總綱，每週更新）
 weekly/          YYYY-Www.md，本週什麼改變了
-briefs/          YYYY-Www.html，對客戶的一頁式摘要
+site/            對客戶的網站（Vercel 專案 weeklyrpt-wky）；YYYY-Www.html 每期一檔，index.html 是最新一期
 ```
 
 ## 主題檔固定格式（新增或修改都要遵守）
@@ -50,7 +50,7 @@ briefs/          YYYY-Www.html，對客戶的一頁式摘要
 - **觀點 vs 事實**：事實寫進「關鍵數據」與「證據日誌」；判斷才寫進「目前觀點」。
 - **不寫買賣建議與目標價**。對客戶的內容一律先給使用者審閱，不自動發送。
 - **顏色**：網頁與圖表漲紅跌綠（台灣慣例）。
-- **部署**：如果 briefs 要部署 Vercel，要手動 `vercel --prod`，先取得使用者確認。
+- **部署**：網站是 https://weeklyrpt-wky.vercel.app 。git push 不會觸發部署，要在 `site/` 手動 `vercel deploy --prod --yes`，部署前先取得使用者確認。頁面設了 noindex，不會被搜尋引擎收錄。
 
 ## 每週流程
 
