@@ -1,0 +1,70 @@
+# HANDOFF — market-brief（換電腦或換 session 時先讀這份）
+
+> 最後更新：2026-09-24。這份文件要能讓完全沒有前情的新 session 直接接手。
+
+## 這是什麼
+
+每週 AI 供應鏈市場觀點週報，給客戶溝通用。三個部分：
+
+| 部分 | 位置 | 說明 |
+|---|---|---|
+| 知識庫 | `kb/` | 依主題拆的 Markdown（總經、個股、12 個產業主題、風險行事曆、總綱 `views.md`），每檔固定格式，每條證據標來源等級 |
+| 網站 | `site/` | 靜態 HTML，部署在 **https://weeklyrpt-wky.vercel.app**（Vercel 專案 `weeklyrpt-wky`）。每期一檔 `site/YYYY-Www.html`，`index.html` 是最新一期 |
+| 每日自動收集 | `.github/workflows/daily-collect.yml` | 每天台北 17:30 跑，寫 `inbox/YYYY-MM-DD.md` 與 `data/`，機器人直接提交到 master |
+
+格式規範、來源等級標記、規則都在 `CLAUDE.md`，**先讀它**。
+
+## 在新電腦接手（依序）
+
+1. 裝好：Claude Code、git、Python 3.12+、Node.js。
+2. `npm i -g vercel`、`gh auth login`、`vercel login`（帳號 wky312，team「wky312's projects」）。
+3. `git clone https://github.com/wky312/market-brief.git`（私有 repo，需 GitHub 授權），進資料夾後：
+   `pip install -r scripts/requirements.txt`
+4. **在 repo 根目錄**執行 `vercel link --yes --project weeklyrpt-wky`（`.vercel/` 被 gitignore，每台電腦要自己連一次）。
+   ⚠️ 不要在 `site/` 裡執行 link：專案的 Root Directory 已設為 `site`，從 `site/` 部署會找不到路徑。
+5. 週報 skill：`weekly-market-brief` 是全域 skill。用 claude-kit 的 `install.sh` 還原；沒有的話複製 `docs/skill-backup/weekly-market-brief/SKILL.md` 到 `~/.claude/skills/weekly-market-brief/SKILL.md`。
+6. **每次開工前先 `git pull`**：機器人每天都會提交新檔案。
+7. 在這個資料夾開 Claude Code，說「做本週市場週報」。
+
+專案記憶（memory）只存在原本那台電腦，不會自動跟過來；需要的資訊都已寫在這份文件與 `CLAUDE.md`。
+
+## 每週流程
+
+`git pull` → 「做本週市場週報」→ 我讀最近 7 天 `inbox/` 挑線索並回頭查證原文 → 更新 `kb/` → 複製上一期 `site/*.html` 換內容 → **`vercel deploy --yes` 產生預覽網址給使用者看** → 使用者說 OK 才 `vercel deploy --prod --yes`。
+
+**使用者的鐵則**：部署前一定先讓使用者看過、同意才上線；預覽網址有 Vercel 登入保護，用使用者自己的帳號看。
+
+## 目前狀態（2026-09-24）
+
+- 網站已上線，內容是 2026-W39：11 張主題卡、台廠月營收表、風險行事曆、資料來源。
+- 知識庫已建：CPU、記憶體、ABF 載板、銅箔基板、被動元件、散熱與液冷、先進封裝、光通訊、AI 融資、CSP 資本支出、Fed、輝達等。
+- 台廠 13 家的 8 月月營收與上半年財報已用官方開放資料補上（`data/tw-supply-chain/202608.json`）。
+- 每日自動收集已在 GitHub 上實測成功（零來源失敗）。
+
+## 待辦
+
+**需要使用者動手**
+- **Vercel 接 GitHub**：`vercel git connect` 一直失敗，原因是 Vercel 的 GitHub App 沒有這個私有 repo 的存取權。使用者要到 https://github.com/apps/vercel/installations/select_target → 選個人帳號 wky312 → Configure → Repository access → 加入 `market-brief`。完成後在 repo 根目錄執行 `vercel git connect https://github.com/wky312/market-brief --yes`。
+  接上後的流程：開分支 push → Vercel 自動產生預覽網址 → 使用者看過 → 合併 master 才自動上正式站。專案已預設「只有 `site/` 有變動才建置」（Ignored Build Step：`git diff --quiet HEAD^ HEAD -- .`），所以每天的資料提交不會觸發部署。
+- **SEC 公告（選用）**：每日收集的 SEC 區塊預設關閉，因為 SEC 規定存取時要附聯絡 email。要開就在 GitHub repo 設 secret `SEC_CONTACT`。
+- **每日 AI 摘要（選用，尚未做）**：目前每日收集只收集不判斷。若要每天由 Claude 讀 inbox 標出重點，用 `schedule` skill 建立排程，會消耗使用者額度，須先問過。
+
+**內容待補**
+- 9/30 美光 FQ4 財報結果 → 更新 `kb/themes/memory.md` 與網站記憶體卡
+- 習近平訪美結果（9/25 後）→ `kb/risks/us-policy.md`、`kb/risks/calendar.md`
+- 仍是「種子」未查證：液冷用量與產值推估（水冷板 2→5 個等）、CoWoS 擴產 40–50%、LightCounting 論點、中際旭創與 1.6T、Agentic AI／工業電腦、A100 租賃至 2029、Fed 主席與「Warsh 未提交點陣圖」
+- CSP 資本支出：逐家核對最新指引，取代目前的二手彙整（簡報 7300+ 億落在公開估計 6500–7700 億內，口徑不同）
+- ABF 載板、CCL、被動元件、散熱：補法說會內容（長約、產能、M9 認證）；報價與供需缺口多為二手
+- 美光原始新聞稿（SEC 連線失敗，目前是 StockTitan 轉載）；三星、SK 海力士最新財報
+
+## 重要眉角（踩過的雷）
+
+- **損益表是年度累計**：證交所、櫃買中心開放資料的損益表，季別=2 代表 1–6 月，不是單季。網站與 kb 一律標「上半年累計」。月營收單位是千元。聯茂媒體報導的「Q2 毛利率 22.02%」與官方上半年 17.33% 口徑不同，加權後吻合。
+- **來源等級**：【一手】直接讀過原文；【二手】媒體或只讀到摘要；【種子】來自顧克勤簡報未查證。TrendForce 新聞稿讀過原文標一手並註明「機構預估」。CNBC 多頁擋爬蟲（403），只能引用搜尋摘要並標二手。
+- **簡報與公開資料的出入**（已在 kb 修正）：輝達財報日是 8/26；Fed 已在 9/16 升息一碼至 3.75–4.00%；Xi 訪美是 9/23–25；Anthropic 上市延後到 10 月下旬；輝達融資平台只是 MOU；半導體關稅已由商務部長確認準備中。
+- **網站名稱用連字號**：`weeklyrpt-wky`，因為底線不能出現在網址主機名稱。
+- **部署**：Vercel 專案 Root Directory 是 `site`；在 repo 根目錄部署。網站設了 noindex（`site/vercel.json` 標頭與頁面 meta）。Vercel 的 SSO 保護是 `all_except_custom_domains`：預覽網址要登入，正式網址是公開的。
+- **設計**：版型來自使用者用 Claude Design 做的設計稿（暖米色底、深藍黑刊頭、宋體標題、紅色編號章節）。設計稿 zip 沒有存進 repo，現在 `site/2026-W39.html` 就是模板：新一期複製它只換內容。漲紅跌綠。
+- **每日收集的網路問題**：本機偶爾被櫃買中心大檔案重置連線，失敗會記在 inbox 檔尾，不影響其他來源；GitHub 雲端環境實測正常。
+- **不要在 Windows 用 `vercel api`** 時讓 Git Bash 改寫路徑，需先 `export MSYS_NO_PATHCONV=1`。
+- 使用者的 email 不要送給第三方服務（例如 SEC），除非使用者明確同意。
