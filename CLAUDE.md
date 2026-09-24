@@ -14,6 +14,8 @@ kb/views.md      目前核心觀點與操作策略（一頁總綱，每週更新
 weekly/          YYYY-Www.md，本週什麼改變了
 scripts/         可重複執行的資料腳本（fetch_tw_supply_chain.py：台廠月營收與財報，證交所／櫃買中心開放資料）
 data/            腳本輸出（data/tw-supply-chain/YYYYMM.json、latest.json）
+inbox/           每日自動收集（YYYY-MM-DD.md）：官方公告、台股行情、媒體標題。未經查證，週報時才篩選
+.github/workflows/daily-collect.yml  每天台北 17:30 自動執行 daily_collect.py 與 fetch_tw_supply_chain.py，有變動才由機器人提交
 site/            對客戶的網站（Vercel 專案 weeklyrpt-wky）；YYYY-Www.html 每期一檔，index.html 是最新一期
 ```
 
@@ -54,6 +56,12 @@ site/            對客戶的網站（Vercel 專案 weeklyrpt-wky）；YYYY-Www.
 - **不寫買賣建議與目標價**。對客戶的內容一律先給使用者審閱，不自動發送。
 - **顏色**：網頁與圖表漲紅跌綠（台灣慣例）。
 - **部署**：網站是 https://weeklyrpt-wky.vercel.app 。在 Vercel 與 GitHub 連結完成前，git push 不會觸發部署，要在 repo 根目錄手動 `vercel deploy --prod --yes`（Root Directory 已設為 site），部署前先取得使用者確認。頁面設了 noindex，不會被搜尋引擎收錄。
+
+## 每日自動收集（不需要人做任何事）
+
+GitHub Actions 每天 17:30（台北）執行，把當天的官方公告、台股行情、新聞標題寫進 `inbox/`，並更新台廠月營收與財報。
+只收集、不判斷、不部署。機器人會直接提交到 master，所以**開始工作前先 `git pull`**。
+SEC 區塊預設關閉（SEC 要求附聯絡 email）；要開啟請在 GitHub repo 設定 secret `SEC_CONTACT`。
 
 ## 每週流程
 
