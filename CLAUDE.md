@@ -51,7 +51,7 @@ site/            對客戶的網站（Vercel 專案 weeklyrpt-wky）；YYYY-Www.
 - **觀點 vs 事實**：事實寫進「關鍵數據」與「證據日誌」；判斷才寫進「目前觀點」。
 - **不寫買賣建議與目標價**。對客戶的內容一律先給使用者審閱，不自動發送。
 - **顏色**：網頁與圖表漲紅跌綠（台灣慣例）。
-- **部署**：網站是 https://weeklyrpt-wky.vercel.app 。git push 不會觸發部署，要在 `site/` 手動 `vercel deploy --prod --yes`，部署前先取得使用者確認。頁面設了 noindex，不會被搜尋引擎收錄。
+- **部署**：網站是 https://weeklyrpt-wky.vercel.app 。在 Vercel 與 GitHub 連結完成前，git push 不會觸發部署，要在 repo 根目錄手動 `vercel deploy --prod --yes`（Root Directory 已設為 site），部署前先取得使用者確認。頁面設了 noindex，不會被搜尋引擎收錄。
 
 ## 每週流程
 
