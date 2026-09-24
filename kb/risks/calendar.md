@@ -10,6 +10,7 @@
 |---|---|---|---|
 | 2026-09-23–25 | 習近平訪美國事訪問（進行中） | 關稅、稀土、AI；中美休戰 | 【二手】[U.S. News](https://www.usnews.com/news/world/articles/2026-09-21/chinas-xi-to-visit-the-us-from-september-23-25) |
 | 2026-09 下旬 | Anthropic 公開送出 S-1（預期） | AI 資金與估值情緒 | 【二手】[ValueAdd VC 轉述 Reuters](https://valueaddvc.com/pulse/anthropic-ipo-timeline-shifts-mid-october-2026) |
+| 2026-09-30 | 美光 FQ4 財報（指引營收 500 億美元 ±10 億、毛利率約 86%） | 記憶體報價、HBM4、AI 硬體毛利 | 【二手】[StockTitan 轉載新聞稿](https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-third-quarter-6f50161e5zxh.html) |
 | 2026-10 中（最早） | Anthropic 路演；目標 10 月下旬掛牌 | 可能在期中選舉前幾天定價，波動風險；募資最多約 1000 億美元、估值最高約 2 兆美元 | 【二手】同上（Reuters 9/5 經 CNBC；交易所未確認；另有一筆 150 億美元循環信貸須先完成） |
 | 2026-10-27–28 | FOMC | 升息路徑；核心 PCE 3.4% 是焦點 | 【一手】[Fed](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm)（利率預測）；會期【種子】 |
 | 2026-11-03 | 美國期中選舉 | 資料中心政治阻力（約 2/3 選民反對） | 【二手】見 [[risks/us-policy]] |

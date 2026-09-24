@@ -8,7 +8,7 @@
 ```
 kb/macro/        總經（fed.md）
 kb/companies/    個股（nvda.md …）
-kb/themes/       產業與技術主題（csp-capex、ai-chip-demand、ai-financing、liquid-cooling、adv-packaging、optical、agentic-ai）
+kb/themes/       產業與技術主題（csp-capex、ai-chip-demand、ai-financing、cpu、memory、adv-packaging、abf-substrate、ccl、optical、passive-components、liquid-cooling、agentic-ai）
 kb/risks/        風險事件行事曆（calendar.md）
 kb/views.md      目前核心觀點與操作策略（一頁總綱，每週更新）
 weekly/          YYYY-Www.md，本週什麼改變了
@@ -38,6 +38,7 @@ site/            對客戶的網站（Vercel 專案 weeklyrpt-wky）；YYYY-Www.
 ## 來源等級標記（每條證據都要標）
 
 - 【一手】：直接讀過原文（公司財報／法說逐字稿／新聞稿、Fed 文件、TWSE 公告）。
+- 研究機構（如 TrendForce）的新聞稿讀過原文者標【一手】，並註明「機構預估」；它們引述他人的資料則視同二手。
 - 【二手】：可信的新聞或研究，但只讀到摘要、標題或搜尋結果，或是聚合網站。對客戶引用前建議改找原始出處。
 - 【種子】：來自顧克勤簡報，尚未查證。
 - 遇到 403 或付費牆，不要假裝讀過，標【二手】並註明「搜尋摘要」。

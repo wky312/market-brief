@@ -6,24 +6,26 @@
 - **總經**：Fed 已在 9/16 升息一碼至 3.75–4.00%，預期年底前再升一次、之後 2027 年持平，但不是長期緊縮循環；核心 PCE 預測 2026 年 3.4%，通膨仍是重點。
 - **風險比簡報寫的更近**：半導體新關稅已由商務部長確認準備中（豁免與在美製造掛鉤，稅率與時程未定）；Xi 9/23–25 訪美進行中；資料中心約 2/3 選民反對，11/3 期中選舉是政策變數；Anthropic 上市延後到 10 月下旬。
 - **供應鏈的壓力點**：整條供應鏈吃緊，記憶體價格大漲已壓低輝達毛利率預期。先進封裝（75% 成本）、液冷、光通訊（Marvell 上調）是 2027 年放量的主題。
+- **上游材料與零組件全面緊俏**：記憶體（TrendForce 預估 3Q26 伺服器 DRAM +13–18%；美光 9/30 公布 FQ4）、CPU（供應受限，2H26–2027 逐步改善）、ABF 載板與 CCL（原料短缺、報價上調）、MLCC（高階交期 5–10 個月）、液冷（滲透率 2026 年預估 53%）。其中載板、CCL、被動元件目前主要是二手來源。
 - **台股**：9/23 加權指數收 48,157，首度站上 48,000，外資買超。
 - **配置思路（簡報）**：持有長期趨勢明確的 AI 供應鏈，增持 2027 年放量的新技術；標的首選具技術、資金與產能的龍頭。這是基金經理人簡報的立場，尚非本專案的結論。
 
 ## 主題連結
 - 總經：[[macro/fed]]、[[macro/tw-market]]
 - 個股：[[companies/nvda]]
-- 主題：[[themes/csp-capex]]、[[themes/ai-chip-demand]]、[[themes/ai-financing]]、[[themes/liquid-cooling]]、[[themes/adv-packaging]]、[[themes/optical]]、[[themes/agentic-ai]]
+- 主題：[[themes/csp-capex]]、[[themes/ai-chip-demand]]、[[themes/ai-financing]]、[[themes/cpu]]、[[themes/memory]]、[[themes/adv-packaging]]、[[themes/abf-substrate]]、[[themes/ccl]]、[[themes/optical]]、[[themes/passive-components]]、[[themes/liquid-cooling]]（散熱與液冷）、[[themes/agentic-ai]]
 - 風險：[[risks/calendar]]、[[risks/us-policy]]
 
 ## 查證狀態（W39）
 | 狀態 | 主題 |
 |---|---|
-| 一手證實 | Fed 決議與預測、輝達法說、輝達融資平台 MOU |
-| 二手證實（來源可信，未讀全文） | 聯發科 75%、Marvell 上調、資料中心民調、半導體關稅、Xi 訪美、台股收盤 |
+| 一手證實 | Fed 決議與預測、輝達法說、輝達融資平台 MOU、Intel／AMD／Arm 財報、TrendForce 的 DRAM／記憶體資本支出／液冷滲透率預估 |
+| 二手證實（來源可信，未讀全文） | 聯發科 75%、Marvell 上調、資料中心民調、半導體關稅、Xi 訪美、台股收盤、美光財報（轉載）、ABF 載板報價、CCL 調價、MLCC 調價與交期、台廠液冷進度 |
 | 部分證實／有出入 | CSP capex（區間吻合，口徑不同）、Anthropic 上市（已延後）、Xi 日期（9/23–25） |
-| 仍為種子（未查證） | 液冷用量與產值推估、CoWoS 擴產幅度、LightCounting 論點、中際旭創、Agentic AI／工業電腦、A100 租賃至 2029、Fed 主席與「Warsh 未提交點陣圖」 |
+| 仍為種子（未查證） | 液冷用量與產值推估（水冷板 2→5 個等）、CoWoS 擴產幅度、LightCounting 論點、中際旭創、Agentic AI／工業電腦、A100 租賃至 2029、Fed 主席與「Warsh 未提交點陣圖」 |
 
 ## 證據日誌（新的在最上面）
+- 2026-09-24｜新增主題：CPU、記憶體、ABF 載板、銅箔基板、被動元件、散熱與液冷｜見各主題檔｜影響：強化（上游供應緊俏）
 - 2026-09-24｜W39 查證：Fed、輝達、融資 MOU 以一手來源證實；關稅、Xi、Anthropic 時程有更新｜見各主題檔｜影響：強化基本面判斷，同時風險升溫
 - 2026-09-23｜顧克勤簡報整體判斷｜【種子】簡報第 2、12 頁｜影響：中性（基準）
 
