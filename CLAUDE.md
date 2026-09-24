@@ -12,6 +12,8 @@ kb/themes/       產業與技術主題（csp-capex、ai-chip-demand、ai-financi
 kb/risks/        風險事件行事曆（calendar.md）
 kb/views.md      目前核心觀點與操作策略（一頁總綱，每週更新）
 weekly/          YYYY-Www.md，本週什麼改變了
+scripts/         可重複執行的資料腳本（fetch_tw_supply_chain.py：台廠月營收與財報，證交所／櫃買中心開放資料）
+data/            腳本輸出（data/tw-supply-chain/YYYYMM.json、latest.json）
 site/            對客戶的網站（Vercel 專案 weeklyrpt-wky）；YYYY-Www.html 每期一檔，index.html 是最新一期
 ```
 
