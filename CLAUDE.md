@@ -57,6 +57,13 @@ site/            對客戶的網站（Vercel 專案 weeklyrpt-wky）；YYYY-Www.
 - **顏色**：網頁與圖表漲紅跌綠（台灣慣例）。
 - **部署**：網站是 https://weeklyrpt-wky.vercel.app 。在 Vercel 與 GitHub 連結完成前，git push 不會觸發部署，要在 repo 根目錄手動 `vercel deploy --prod --yes`（Root Directory 已設為 site），部署前先取得使用者確認。頁面設了 noindex，不會被搜尋引擎收錄。
 
+## 每日摘要（Claude Code 雲端排程 routine，吃訂閱額度非 API 計費）
+
+`market-brief-daily-digest`（https://claude.ai/code/routines/trig_01Hf2zdLjJu8X87fGA5HF13E）每天台北 06:00 執行：
+讀當天 `inbox/`，對照 `kb/views.md`／`kb/risks/calendar.md` 的待觀察事項，挑重點寫成 `digests/YYYY-MM-DD.md` 並直接 commit。
+只寫這一個檔案，不碰 `kb/`／`site/`，不觸發部署；是給使用者參考的內部筆記，不是正式週報。
+跟下面「每日自動收集」是兩個機制：收集用 GitHub Actions（免費、只搬資料）、摘要用 Claude Code routine（吃訂閱額度、需要判斷）。
+
 ## 每日自動收集（不需要人做任何事）
 
 GitHub Actions 每天 17:30（台北）執行，把當天的官方公告、台股行情、新聞標題寫進 `inbox/`，並更新台廠月營收與財報。

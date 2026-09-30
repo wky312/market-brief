@@ -40,6 +40,7 @@
 - 知識庫已建：CPU、記憶體、ABF 載板、銅箔基板、被動元件、散熱與液冷、先進封裝、光通訊、AI 融資、CSP 資本支出、Fed、輝達等。
 - 台廠 13 家的 8 月月營收與上半年財報已用官方開放資料補上（`data/tw-supply-chain/202608.json`）。
 - 每日自動收集已在 GitHub 上實測成功（零來源失敗）。
+- **每日摘要**（2026-09-30 上線）：Claude Code 雲端 routine `market-brief-daily-digest`，每天台北 06:00 讀 inbox 寫 `digests/YYYY-MM-DD.md`，吃使用者訂閱額度非 API 計費。管理：https://claude.ai/code/routines/trig_01Hf2zdLjJu8X87fGA5HF13E
 
 ## 待辦
 
