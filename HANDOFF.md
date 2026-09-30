@@ -1,6 +1,6 @@
 # HANDOFF — market-brief（換電腦或換 session 時先讀這份）
 
-> 最後更新：2026-09-24。這份文件要能讓完全沒有前情的新 session 直接接手。
+> 最後更新：2026-09-30。這份文件要能讓完全沒有前情的新 session 直接接手。
 
 ## 這是什麼
 
@@ -34,9 +34,9 @@
 
 **使用者的鐵則**：部署前一定先讓使用者看過、同意才上線；預覽網址有 Vercel 登入保護，用使用者自己的帳號看。
 
-## 目前狀態（2026-09-24）
+## 目前狀態（2026-09-30）
 
-- 網站已上線，內容是 2026-W39：11 張主題卡、台廠月營收表、風險行事曆、資料來源。
+- 網站已上線，內容是 2026-W40：11 張主題卡、台廠月營收表、風險行事曆、資料來源。
 - 知識庫已建：CPU、記憶體、ABF 載板、銅箔基板、被動元件、散熱與液冷、先進封裝、光通訊、AI 融資、CSP 資本支出、Fed、輝達等。
 - 台廠 13 家的 8 月月營收與上半年財報已用官方開放資料補上（`data/tw-supply-chain/202608.json`）。
 - 每日自動收集已在 GitHub 上實測成功（零來源失敗）。
@@ -48,7 +48,6 @@
 - **Vercel 接 GitHub**：`vercel git connect` 一直失敗，原因是 Vercel 的 GitHub App 沒有這個私有 repo 的存取權。使用者要到 https://github.com/apps/vercel/installations/select_target → 選個人帳號 wky312 → Configure → Repository access → 加入 `market-brief`。完成後在 repo 根目錄執行 `vercel git connect https://github.com/wky312/market-brief --yes`。
   接上後的流程：開分支 push → Vercel 自動產生預覽網址 → 使用者看過 → 合併 master 才自動上正式站。專案已預設「只有 `site/` 有變動才建置」（Ignored Build Step：`git diff --quiet HEAD^ HEAD -- .`），所以每天的資料提交不會觸發部署。
 - **SEC 公告（選用）**：每日收集的 SEC 區塊預設關閉，因為 SEC 規定存取時要附聯絡 email。要開就在 GitHub repo 設 secret `SEC_CONTACT`。
-- **每日 AI 摘要（選用，尚未做）**：目前每日收集只收集不判斷。若要每天由 Claude 讀 inbox 標出重點，用 `schedule` skill 建立排程，會消耗使用者額度，須先問過。
 
 **內容待補**
 - 9/30 美光 FQ4 財報結果 → 更新 `kb/themes/memory.md` 與網站記憶體卡
