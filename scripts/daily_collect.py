@@ -185,13 +185,17 @@ def mops(today):
 # ---------------------------------------------------------------- 台股行情
 @safe('台股行情')
 def market():
+    # 改用 FMTQIK 時間序列（取最後一筆＝最近交易日），比 exchangeReport/MI_INDEX 這種「當日快照」端點更新更即時、
+    # 不會卡在快取的舊交易日（2026-09-25~09-30 的自動收集都因此連續回報 9/24 的舊值，W40 手動查證才發現）。
     out = []
-    idx = get_json('https://openapi.twse.com.tw/v1/exchangeReport/MI_INDEX', headers=UA)
-    for r in idx:
-        if r.get('指數') == '發行量加權股價指數':
-            sign = r.get('漲跌') or ''
-            sign = '+' if sign.strip() in ('+', '') and not str(r.get('漲跌點數', '')).startswith('-') else '-'
-            out.append(f"- 加權指數 **{r.get('收盤指數')}**（{sign}{str(r.get('漲跌點數')).lstrip('+-')}，{r.get('漲跌百分比(%)', r.get('漲跌百分比', ''))}%），資料日 {roc(r.get('日期'))}")
+    j = get_json('https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?response=json', headers=UA)
+    rows = j.get('data') or []
+    if rows:
+        date, _shares, _amt, _cnt, close, chg = rows[-1]
+        date = date.replace('/', '')
+        chg_f = float(chg.replace(',', ''))
+        pct = chg_f / (float(close.replace(',', '')) - chg_f) * 100
+        out.append(f"- 加權指數 **{close}**（{chg_f:+.2f}，{pct:+.2f}%），資料日 {roc(date)}")
     return out
 
 
