@@ -19,7 +19,7 @@
 
 ## 已發生
 - 2026-09-30｜**美光 FQ4：營收 542.3 億美元、non-GAAP 毛利率 87.0%、non-GAAP EPS 33.42 美元，全面優於指引（500 億 ±10 億／約 86%／31.00 ±1.00）與共識（約 512 億）；FQ1 FY2027 指引 615 億 ±15 億**｜【一手】[SEC 8-K 附件 99.1](https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm)｜見 [[themes/memory]]
-- 2026-05-22｜Kevin Warsh 宣誓就任 Fed 主席，FOMC 一致推選為委員會主席（補登：此前知識庫將主席人選標為「種子」）｜【一手】[Fed 新聞稿](https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm)｜見 [[macro/fed]]
+- 2026-05-22｜Kevin Warsh 宣誓就任 Fed 主席，FOMC 一致推選為委員會主席；他未提交 9/16 SEP 點陣圖（18 人提交／滿額 19）｜【一手】[Fed 新聞稿](https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm)、[SEP](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm)｜見 [[macro/fed]]
 - 2026-09-24–29｜川習會：貿易休兵延至 2027/1/10，半導體排除在外｜【二手】見 [[risks/us-policy]]
 - 2026-09-28｜輝達宣布 1500 億美元新增回購授權｜【一手】見 [[companies/nvda]]
 - 2026-09-16｜FOMC 升息一碼至 3.75–4.00%，12-0｜【一手】[Fed 聲明](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm)｜見 [[macro/fed]]
