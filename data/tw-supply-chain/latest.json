@@ -1,20 +1,20 @@
 {
  "source": "證交所、櫃買中心開放資料",
- "ym": "202608",
+ "ym": "202609",
  "companies": {
   "3037": {
    "name": "欣興",
    "theme": "ABF 載板",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 177.46,
-    "mom_pct": 9.18,
-    "yoy_pct": 56.26,
-    "ytd_bn": 1143.35,
-    "ytd_yoy_pct": 34.16,
+    "ym": "202609",
+    "month_bn": 186.51,
+    "mom_pct": 5.1,
+    "yoy_pct": 64.67,
+    "ytd_bn": 1329.86,
+    "ytd_yoy_pct": 37.74,
     "note": "產能及客戶需求增加",
-    "published": "1150917"
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -24,23 +24,23 @@
     "gross_margin_pct": 21.61,
     "op_margin_pct": 11.71,
     "eps": 11.7,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 27.0
+   "recent_vs_ytd_avg_pct": 31.1
   },
   "8046": {
    "name": "南電",
    "theme": "ABF 載板",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 53.53,
-    "mom_pct": -1.6,
-    "yoy_pct": 40.59,
-    "ytd_bn": 355.45,
-    "ytd_yoy_pct": 39.56,
-    "note": "-",
-    "published": "1150917"
+    "ym": "202609",
+    "month_bn": 55.86,
+    "mom_pct": 4.36,
+    "yoy_pct": 57.82,
+    "ytd_bn": 411.31,
+    "ytd_yoy_pct": 41.79,
+    "note": "因受市場需求成長影響。",
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -50,23 +50,23 @@
     "gross_margin_pct": 20.73,
     "op_margin_pct": 17.18,
     "eps": 5.53,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 30.8
+   "recent_vs_ytd_avg_pct": 32.3
   },
   "3189": {
    "name": "景碩",
    "theme": "ABF 載板",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 48.1,
-    "mom_pct": 5.73,
-    "yoy_pct": 40.58,
-    "ytd_bn": 329.6,
-    "ytd_yoy_pct": 32.09,
+    "ym": "202609",
+    "month_bn": 51.81,
+    "mom_pct": 7.73,
+    "yoy_pct": 44.47,
+    "ytd_bn": 381.41,
+    "ytd_yoy_pct": 33.64,
     "note": "-",
-    "published": "1150917"
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -76,23 +76,23 @@
     "gross_margin_pct": 23.77,
     "op_margin_pct": 10.89,
     "eps": 3.74,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 19.0
+   "recent_vs_ytd_avg_pct": 23.2
   },
   "2383": {
    "name": "台光電",
    "theme": "銅箔基板",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 201.46,
-    "mom_pct": 4.89,
-    "yoy_pct": 129.85,
-    "ytd_bn": 1196.95,
-    "ytd_yoy_pct": 95.18,
+    "ym": "202609",
+    "month_bn": 215.32,
+    "mom_pct": 6.88,
+    "yoy_pct": 168.87,
+    "ytd_bn": 1412.27,
+    "ytd_yoy_pct": 103.69,
     "note": "受惠於AI伺服器成長力道",
-    "published": "1150917"
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -102,23 +102,23 @@
     "gross_margin_pct": 32.03,
     "op_margin_pct": 24.72,
     "eps": 42.46,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 46.9
+   "recent_vs_ytd_avg_pct": 51.6
   },
   "6274": {
    "name": "台燿",
    "theme": "銅箔基板",
    "market": "上櫃",
    "revenue": {
-    "ym": "202608",
+    "ym": "202609",
     "month_bn": 61.26,
     "mom_pct": 3.57,
     "yoy_pct": 114.8,
     "ytd_bn": 423.04,
     "ytd_yoy_pct": 99.4,
     "note": "產品組合優化",
-    "published": "1151011"
+    "published": "1151012"
    },
    "income_ytd": {
     "year": 2026,
@@ -128,23 +128,23 @@
     "gross_margin_pct": 27.83,
     "op_margin_pct": 21.29,
     "eps": 12.4,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 121.1
+   "recent_vs_ytd_avg_pct": 47.4
   },
   "6213": {
    "name": "聯茂",
    "theme": "銅箔基板",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 50.44,
-    "mom_pct": 6.21,
-    "yoy_pct": 97.93,
-    "ytd_bn": 304.66,
-    "ytd_yoy_pct": 42.25,
+    "ym": "202609",
+    "month_bn": 58.24,
+    "mom_pct": 15.47,
+    "yoy_pct": 110.74,
+    "ytd_bn": 362.9,
+    "ytd_yoy_pct": 50.07,
     "note": "受惠於漲價效應和AI相關需求成長",
-    "published": "1150917"
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -154,23 +154,23 @@
     "gross_margin_pct": 17.33,
     "op_margin_pct": 10.99,
     "eps": 4.39,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 42.1
+   "recent_vs_ytd_avg_pct": 51.1
   },
   "2327": {
    "name": "國巨",
    "theme": "被動元件",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 163.32,
-    "mom_pct": 1.25,
-    "yoy_pct": 51.8,
-    "ytd_bn": 1150.85,
-    "ytd_yoy_pct": 34.95,
-    "note": "主要係因客戶需求強勁",
-    "published": "1150917"
+    "ym": "202609",
+    "month_bn": 170.68,
+    "mom_pct": 4.51,
+    "yoy_pct": 46.12,
+    "ytd_bn": 1321.54,
+    "ytd_yoy_pct": 36.29,
+    "note": "-",
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -180,23 +180,23 @@
     "gross_margin_pct": 38.32,
     "op_margin_pct": 25.85,
     "eps": 8.48,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 17.9
+   "recent_vs_ytd_avg_pct": 19.9
   },
   "2492": {
    "name": "華新科",
    "theme": "被動元件",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 45.69,
-    "mom_pct": 2.81,
-    "yoy_pct": 45.54,
-    "ytd_bn": 299.41,
-    "ytd_yoy_pct": 22.1,
-    "note": "-",
-    "published": "1150917"
+    "ym": "202609",
+    "month_bn": 48.89,
+    "mom_pct": 7.01,
+    "yoy_pct": 53.93,
+    "ytd_bn": 348.3,
+    "ytd_yoy_pct": 25.75,
+    "note": "主要受惠於中國大陸十一長假前出貨動能增強,及AI/資料中心及汽車電子等應用需求強勁,產品組合與定價持續優化。",
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -206,23 +206,23 @@
     "gross_margin_pct": 19.38,
     "op_margin_pct": 9.02,
     "eps": 4.93,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 30.8
+   "recent_vs_ytd_avg_pct": 34.1
   },
   "6173": {
    "name": "信昌電",
    "theme": "被動元件",
    "market": "上櫃",
    "revenue": {
-    "ym": "202608",
+    "ym": "202609",
     "month_bn": 5.27,
     "mom_pct": -4.54,
     "yoy_pct": 54.76,
     "ytd_bn": 40.15,
     "ytd_yoy_pct": 29.28,
     "note": "主要是AI應用需求增加，致營收成長。",
-    "published": "1151011"
+    "published": "1151012"
    },
    "income_ytd": {
     "year": 2026,
@@ -232,23 +232,23 @@
     "gross_margin_pct": 28.63,
     "op_margin_pct": 21.45,
     "eps": 2.98,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 103.6
+   "recent_vs_ytd_avg_pct": 35.7
   },
   "3017": {
    "name": "奇鋐",
    "theme": "散熱",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 194.81,
-    "mom_pct": 4.79,
-    "yoy_pct": 54.34,
-    "ytd_bn": 1362.3,
-    "ytd_yoy_pct": 76.1,
+    "ym": "202609",
+    "month_bn": 210.18,
+    "mom_pct": 7.89,
+    "yoy_pct": 44.92,
+    "ytd_bn": 1572.48,
+    "ytd_yoy_pct": 71.17,
     "note": "因客戶需求增加,使營收成長",
-    "published": "1150917"
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -258,23 +258,23 @@
     "gross_margin_pct": 31.17,
     "op_margin_pct": 25.97,
     "eps": 44.54,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 16.4
+   "recent_vs_ytd_avg_pct": 20.4
   },
   "3324": {
    "name": "雙鴻",
    "theme": "散熱",
    "market": "上櫃",
    "revenue": {
-    "ym": "202608",
+    "ym": "202609",
     "month_bn": 28.84,
     "mom_pct": -8.19,
     "yoy_pct": 23.23,
     "ytd_bn": 270.4,
     "ytd_yoy_pct": 72.39,
     "note": "AI伺服器液冷散熱系統市佔率持續攀升",
-    "published": "1151011"
+    "published": "1151012"
    },
    "income_ytd": {
     "year": 2026,
@@ -284,23 +284,23 @@
     "gross_margin_pct": 29.03,
     "op_margin_pct": 16.87,
     "eps": 23.01,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 70.2
+   "recent_vs_ytd_avg_pct": 13.5
   },
   "3653": {
    "name": "健策",
    "theme": "散熱",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 32.26,
-    "mom_pct": 0.4,
-    "yoy_pct": 90.9,
-    "ytd_bn": 190.19,
-    "ytd_yoy_pct": 42.93,
+    "ym": "202609",
+    "month_bn": 30.54,
+    "mom_pct": -5.32,
+    "yoy_pct": 79.97,
+    "ytd_bn": 220.73,
+    "ytd_yoy_pct": 47.12,
     "note": "因客戶端需求成長，致本月較去年同期增加百分比達50%以上。",
-    "published": "1150917"
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -310,23 +310,23 @@
     "gross_margin_pct": 44.69,
     "op_margin_pct": 35.34,
     "eps": 25.33,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 53.6
+   "recent_vs_ytd_avg_pct": 50.9
   },
   "8996": {
    "name": "高力",
    "theme": "散熱",
    "market": "上市",
    "revenue": {
-    "ym": "202608",
-    "month_bn": 12.04,
-    "mom_pct": 30.48,
-    "yoy_pct": 112.84,
-    "ytd_bn": 78.55,
-    "ytd_yoy_pct": 115.03,
-    "note": "說明:本年累計營收較去年同期增加115.03%,主要係板式熱交換器及熱能產品年度營收分別較去年同期增加18.73%及158.14%所致。",
-    "published": "1150917"
+    "ym": "202609",
+    "month_bn": 16.16,
+    "mom_pct": 34.24,
+    "yoy_pct": 153.78,
+    "ytd_bn": 94.71,
+    "ytd_yoy_pct": 120.78,
+    "note": "說明:本年累計營收較去年同期增加120.78%，主要係板式熱交換器及熱能產品年度營收分別較去年同期增加19.94%及163.69%所致",
+    "published": "1151011"
    },
    "income_ytd": {
     "year": 2026,
@@ -336,9 +336,9 @@
     "gross_margin_pct": 27.8,
     "op_margin_pct": 17.58,
     "eps": 8.69,
-    "published": "1151011"
+    "published": "1151012"
    },
-   "recent_vs_ytd_avg_pct": 11.4
+   "recent_vs_ytd_avg_pct": 30.7
   }
  }
 }
