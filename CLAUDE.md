@@ -16,6 +16,9 @@ scripts/         可重複執行的資料腳本（fetch_tw_supply_chain.py：台
 data/            腳本輸出（data/tw-supply-chain/YYYYMM.json、latest.json）
 inbox/           每日自動收集（YYYY-MM-DD.md）：官方公告、台股行情、媒體標題。未經查證，週報時才篩選
 .github/workflows/daily-collect.yml  每天台北 17:30 自動執行 daily_collect.py 與 fetch_tw_supply_chain.py，有變動才由機器人提交
+scripts/fetch_indicators.py、build_live.py  指標抓取（FRED／證交所／SEC／Yahoo／Polymarket）與儀表板頁面產生器
+data/indicators/、data/news/  指標與結構化新聞（給 live.html 用）
+site/live.html   AI 資本循環儀表板：**機器每日多次自動產生並自動部署，不經人工審閱**
 site/            對客戶的網站（Vercel 專案 weeklyrpt-wky）；YYYY-Www.html 每期一檔，index.html 是最新一期
 ```
 
@@ -69,6 +72,13 @@ site/            對客戶的網站（Vercel 專案 weeklyrpt-wky）；YYYY-Www.
 GitHub Actions 每天 17:30（台北）執行，把當天的官方公告、台股行情、新聞標題寫進 `inbox/`，並更新台廠月營收與財報。
 只收集、不判斷、不部署。機器人會直接提交到 master，所以**開始工作前先 `git pull`**。
 SEC 區塊預設關閉（SEC 要求附聯絡 email）；要開啟請在 GitHub repo 設定 secret `SEC_CONTACT`。
+
+## 儀表板 /live（全自動，使用者已同意免審閱上線）
+
+`daily-collect.yml` 每天約 4 次（台北 08:30／14:30／17:30／21:30，GitHub 排程會延遲）及 `digests/**` 有 push 時：收集 → `fetch_indicators.py` → `build_live.py` → 提交 → 用 `VERCEL_TOKEN` 直接 `vercel deploy --prod`。
+需要 GitHub secrets：`SEC_CONTACT`（已設）、`VERCEL_TOKEN`（沒設就只收集不部署）。每日摘要會原樣上網並標「AI 整理、未經人工審閱」。
+**週報本體（index.html、YYYY-Www.html）仍維持：先預覽、使用者同意才上線。** 但注意 CI 部署會把 repo 內當下的 `site/` 全部上線，所以未經同意的週報不要 push 到 master。
+燈號門檻在 `fetch_indicators.py` 的 `lights()`。簡報來源（復華 00418A 內部資料）不得在公開頁面引用或標示。
 
 ## 每週流程
 

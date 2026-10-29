@@ -46,7 +46,18 @@ NEWS_QUERIES = [
     ('CPU', '伺服器 CPU Intel AMD Arm'), ('記憶體', 'DRAM HBM 記憶體 報價'), ('先進封裝', 'CoWoS 先進封裝'),
     ('ABF 載板', 'ABF 載板'), ('銅箔基板', '銅箔基板 CCL 漲價'), ('被動元件', 'MLCC 被動元件 漲價'),
     ('散熱與液冷', '液冷 散熱 AI 伺服器'), ('光通訊', 'CPO 光通訊 矽光子'),
+    # 拆彈儀表板（復華 00418A〈拆彈行動〉四顆未爆彈）：選舉、資金缺口、信用利差
+    ('期中選舉與 AI', '期中選舉 AI 資料中心'), ('CSP 資本支出', '資本支出 微軟 Google 亞馬遜 Meta 財報'),
+    ('Neocloud 與信用', 'CoreWeave 債券 殖利率'), ('AI 信用利差', 'AI 高收益債 利差 信用風險'),
+    ('外資與匯率', '外資 賣超 新台幣'), ('美債殖利率', '美國 10年期 公債殖利率'),
 ]
+# 英文來源補一手觀察不到的國際新聞：(主題, 查詢)
+NEWS_QUERIES_EN = [
+    ('期中選舉與 AI', 'midterm elections data center AI'), ('CSP 資本支出', 'hyperscaler capex guidance 2027'),
+    ('Neocloud 與信用', 'CoreWeave bonds neocloud financing'), ('AI 信用利差', 'AI debt credit spreads high yield'),
+    ('美債殖利率', 'Treasury yields 10-year'), ('聯準會', 'FOMC decision Fed'),
+]
+NEWS_ITEMS = []  # 結構化輸出，給網頁用；與 inbox 的 Markdown 內容相同
 
 failures = []
 
@@ -240,8 +251,10 @@ def closes():
 def news(since):
     out = []
     seen = set()
-    for label, q in NEWS_QUERIES:
-        url = 'https://news.google.com/rss/search?q=%s&hl=zh-TW&gl=TW&ceid=TW:zh-Hant' % urllib.parse.quote(q + ' when:2d')
+    jobs = [(label, q, 'zh') for label, q in NEWS_QUERIES] + [(label, q, 'en') for label, q in NEWS_QUERIES_EN]
+    for label, q, lang in jobs:
+        url = ('https://news.google.com/rss/search?q=%s&hl=zh-TW&gl=TW&ceid=TW:zh-Hant' if lang == 'zh'
+               else 'https://news.google.com/rss/search?q=%s&hl=en-US&gl=US&ceid=US:en') % urllib.parse.quote(q + ' when:2d')
         try:
             root = ET.fromstring(get(url, headers=UA).content)
         except Exception as e:  # noqa: BLE001
@@ -257,6 +270,8 @@ def news(since):
             if d and d < since:
                 continue
             items.append(f"- {md_link(title, it.findtext('link'))}")
+            NEWS_ITEMS.append({'topic': label, 'lang': lang, 'title': title, 'url': it.findtext('link'),
+                               'source': clean(it.findtext('source')), 'time': d.astimezone(TZ).isoformat(timespec='minutes') if d else ''})
             if len(items) >= 6:
                 break
         if items:
@@ -292,6 +307,11 @@ def main():
     if failures:
         lines += ['## 來源失敗', ''] + [f'- {f}' for f in failures] + ['']
 
+    if NEWS_ITEMS:  # 抓不到新聞時保留上一份，不要用空檔覆蓋
+        import json
+        (ROOT / 'data' / 'news').mkdir(parents=True, exist_ok=True)
+        (ROOT / 'data' / 'news' / 'latest.json').write_text(
+            json.dumps({'generated_at': f'{now:%Y-%m-%dT%H:%M}', 'items': NEWS_ITEMS}, ensure_ascii=False, indent=1), encoding='utf-8')
     INBOX.mkdir(exist_ok=True)
     path = INBOX / f'{day}.md'
     path.write_text('\n'.join(lines), encoding='utf-8')

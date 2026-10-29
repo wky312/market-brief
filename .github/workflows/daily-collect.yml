@@ -1,12 +1,21 @@
 name: daily-collect
 
-# 每天台北時間 17:30（UTC 09:30）：台股收盤與法人資料都已公布。
-# 只收集官方公告、行情與新聞標題，寫入 inbox/；台廠月營收與財報更新到 data/。
-# 不會部署網站，也不會改 kb/ 或 site/。
+# 每天多次自動更新（台北時間約 08:30、14:30、17:30、21:30）：
+#   收集官方公告、行情、新聞標題 → inbox/、data/；抓拆彈指標 → data/indicators/；
+#   重建 site/live.html（儀表板）並用 Vercel token 直接部署正式站。
+# 為什麼多次：GitHub 排程常延遲數小時；Fed 聲明（台北凌晨）、美債與美股（台北夜間）也要即時反映。
+# 週報（site/index.html、site/YYYY-Www.html）不會被自動改動；只有 live.html 自動上線。
+# 需要 secrets：SEC_CONTACT（SEC 要求的聯絡 email）、VERCEL_TOKEN（沒設就只收集、不部署）。
 on:
   schedule:
+    - cron: '30 0 * * *'
+    - cron: '30 6 * * *'
     - cron: '30 9 * * *'
+    - cron: '30 13 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - 'digests/**'  # Claude routine 寫入每日摘要後，立刻重建並部署
 
 permissions:
   contents: write
@@ -15,10 +24,14 @@ concurrency:
   group: daily-collect
   cancel-in-progress: false
 
+env:
+  VERCEL_ORG_ID: team_HhrfH2w3tFKEPlwBq7URHUGR
+  VERCEL_PROJECT_ID: prj_65uebQfAkhUnyN2ZmhyNSisUan8E
+
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -40,11 +53,20 @@ jobs:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python scripts/daily_collect.py
 
+      - name: 拆彈指標
+        continue-on-error: true
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python scripts/fetch_indicators.py
+
+      - name: 重建儀表板頁面
+        run: python scripts/build_live.py
+
       - name: 提交變更
         run: |
           git config user.name "market-brief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add inbox data
+          git add inbox data site/live.html
           if git diff --cached --quiet; then
             echo "沒有新資料"
           else
@@ -52,3 +74,13 @@ jobs:
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
+
+      - name: 部署儀表板到正式站
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          if [ -z "$VERCEL_TOKEN" ]; then
+            echo "::warning::未設定 VERCEL_TOKEN，略過部署（資料已提交，但網站不會更新）"
+            exit 0
+          fi
+          npx --yes vercel@65.7.0 deploy --prod --yes --token "$VERCEL_TOKEN"

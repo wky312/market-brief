@@ -49,6 +49,15 @@
 - 每日自動收集已在 GitHub 上實測成功（零來源失敗）。
 - **每日摘要**（2026-09-30 上線）：Claude Code 雲端 routine `market-brief-daily-digest`，每天台北 06:00 讀 inbox 寫 `digests/YYYY-MM-DD.md`，吃使用者訂閱額度非 API 計費。管理：https://claude.ai/code/routines/trig_01Hf2zdLjJu8X87fGA5HF13E
 
+## 儀表板 /live（2026-10-29 新增）
+
+`site/live.html` 由 `scripts/build_live.py` 產生，資料來自 `data/indicators/latest.json`、`data/news/latest.json`、最新 `digests/*.md`。
+自動部署走 GitHub Actions + Vercel token（不依賴 Vercel↔GitHub App）。細節見 `CLAUDE.md`。
+- Polymarket 在本機被 SSL 擋（公司網路攔截），只能在 Actions 上驗證；抓不到時該卡片自動省略。
+- SEC XBRL 是年度累計，`quarterly()` 用相減還原單季；各公司標籤不同，`pick()` 挑最新季最晚的標籤。利息保障倍數僅供試算。
+- 「AI 高收益債利差」無免費來源，用 FRED 全體高收益 OAS 代理（約 318bp，與券商 AI 專屬指數口徑不同）。
+- 週報目前停在 W40（9/30），W41–W43 尚未做。
+
 ## 待辦
 
 **需要使用者動手**
