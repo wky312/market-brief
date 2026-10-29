@@ -56,7 +56,9 @@
 - Polymarket 在本機被 SSL 擋（公司網路攔截），只能在 Actions 上驗證；抓不到時該卡片自動省略。
 - SEC XBRL 是年度累計，`quarterly()` 用相減還原單季；各公司標籤不同，`pick()` 挑最新季最晚的標籤。利息保障倍數僅供試算。
 - 「AI 高收益債利差」無免費來源，用 FRED 全體高收益 OAS 代理（約 318bp，與券商 AI 專屬指數口徑不同）。
-- 週報目前停在 W40（9/30），W41–W43 尚未做。
+- 週報 W41–W43 已於 2026-10-29 補寫（`scripts/build_weekly.py` + `scripts/weekly_specs.py`，沿用 W40 版型；內容寫在 specs，不是手改 HTML）。在分支 `weekly/w41-w43`，**使用者看過預覽同意後才合併 master**（合併後 CI 會把整個 `site/` 部署上線）。W44 起請接著這套做法。
+
+- ⚠️ `data/tw-supply-chain/202608.json` 的上櫃公司（台燿、信昌電、雙鴻）數值與 9 月檔相同，疑似月份輪替時被覆蓋，8 月檔不可信（9 月檔月增率與 W40 的 8 月數字吻合）。待查 `fetch_tw_supply_chain.py`。
 
 ## 待辦
 
