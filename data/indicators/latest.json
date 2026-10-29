@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-29T21:31+08:00",
+ "generated_at": "2026-10-30T00:22+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -1591,13 +1591,9 @@
   "BAMLH0A0HYM2": {
    "label": "美國高收益債利差（全體 OAS，AI 專屬指數的代理）",
    "unit": "%",
-   "date": "2026-10-27",
-   "value": 3.18,
+   "date": "2026-10-28",
+   "value": 3.14,
    "history": [
-    [
-     "2026-04-30",
-     2.83
-    ],
     [
      "2026-05-01",
      2.77
@@ -2113,6 +2109,10 @@
     [
      "2026-10-27",
      3.18
+    ],
+    [
+     "2026-10-28",
+     3.14
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
@@ -2120,17 +2120,9 @@
   "DBAA": {
    "label": "Baa 公司債殖利率",
    "unit": "%",
-   "date": "2026-10-26",
-   "value": 6.45,
+   "date": "2026-10-28",
+   "value": 6.48,
    "history": [
-    [
-     "2026-04-21",
-     6.0
-    ],
-    [
-     "2026-04-22",
-     5.99
-    ],
     [
      "2026-04-23",
      6.02
@@ -2642,6 +2634,14 @@
     [
      "2026-10-26",
      6.45
+    ],
+    [
+     "2026-10-27",
+     6.44
+    ],
+    [
+     "2026-10-28",
+     6.48
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/DBAA"
@@ -3243,10 +3243,6 @@
    "value": 19995.0659,
    "history": [
     [
-     "2025-09-24",
-     18758.4085
-    ],
-    [
      "2025-10-01",
      18782.9184
     ],
@@ -3731,18 +3727,25 @@
   "url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html"
  },
  "neocloud": {
+  "CRWV": {
+   "name": "CoreWeave",
+   "date": "2026-10-29",
+   "close": 63.36000061035156,
+   "mtd_pct": -28.46336137669182,
+   "url": "https://finance.yahoo.com/quote/CRWV"
+  },
   "NBIS": {
    "name": "Nebius",
    "date": "2026-10-29",
-   "close": 174.63999938964844,
-   "mtd_pct": -24.81487846244379,
+   "close": 176.5399932861328,
+   "mtd_pct": -23.99690278375022,
    "url": "https://finance.yahoo.com/quote/NBIS"
   },
   "IREN": {
    "name": "IREN",
    "date": "2026-10-29",
-   "close": 27.282699584960938,
-   "mtd_pct": -32.88389037921186,
+   "close": 27.213300704956055,
+   "mtd_pct": -33.05461332484497,
    "url": "https://finance.yahoo.com/quote/IREN"
   }
  },
@@ -4004,7 +4007,7 @@
  },
  "odds": {
   "title": "Which party will win the House in 2026?",
-  "dem_house": 93.5,
+  "dem_house": 92.5,
   "url": "https://polymarket.com/event/which-party-will-win-the-house-in-2026"
  },
  "lights": [
@@ -4018,8 +4021,8 @@
   {
    "name": "高收益債利差（全體代理）",
    "status": "neutral",
-   "value": "318bp",
-   "date": "2026-10-27",
+   "value": "314bp",
+   "date": "2026-10-28",
    "rule": "轉佳：回落 300bp 以下；警訊：一週擴大 25bp 以上。券商用 AI 專屬指數，此處為全體高收益，口徑不同"
   },
   {
