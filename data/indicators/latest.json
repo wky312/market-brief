@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-30T14:10+08:00",
+ "generated_at": "2026-10-30T21:20+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3468,13 +3468,13 @@
  },
  "taiex": {
   "label": "加權指數",
-  "date": "2026-10-29",
-  "value": 46368.33,
+  "date": "2026-10-30",
+  "value": 45211.83,
   "high": {
    "date": "2026-10-06",
    "value": 49822.55
   },
-  "drawdown_pct": -6.933045378046687,
+  "drawdown_pct": -9.254283451971046,
   "history": [
    [
     "2026-08-03",
@@ -3711,19 +3711,23 @@
    [
     "2026-10-29",
     46368.33
+   ],
+   [
+    "2026-10-30",
+    45211.83
    ]
   ],
   "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
  },
  "flows": {
-  "date": "2026-10-29",
-  "foreign_day": -688.1527651,
-  "trust_day": 70.44302296,
-  "foreign_month": -8818.49576112,
-  "trust_month": 1900.45083593,
-  "month_days": 18,
-  "trust_streak": 13,
-  "foreign_last3": -608.97529861,
+  "date": "2026-10-30",
+  "foreign_day": -1124.67249894,
+  "trust_day": 236.18796307,
+  "foreign_month": -9943.16826006,
+  "trust_month": 2136.638799,
+  "month_days": 19,
+  "trust_streak": 14,
+  "foreign_last3": -1653.25906616,
   "url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html"
  },
  "neocloud": {
@@ -3856,15 +3860,6 @@
    "name": "亞馬遜",
    "quarters": [
     {
-     "end": "2025-06-30",
-     "capex": 32.183,
-     "ocf": 32.515,
-     "fcf": 0.33200000000000074,
-     "capex_ocf": 98.97893280024603,
-     "coverage": 37.1531007751938,
-     "capex_yoy": null
-    },
-    {
      "end": "2025-09-30",
      "capex": 35.095,
      "ocf": 35.525,
@@ -3889,7 +3884,7 @@
      "fcf": -18.171000000000003,
      "capex_ocf": 169.8025507068224,
      "coverage": 29.815,
-     "capex_yoy": 76.67772492905394
+     "capex_yoy": null
     },
     {
      "end": "2026-06-30",
@@ -3899,6 +3894,15 @@
      "capex_ocf": 119.43508052966708,
      "coverage": 20.898782343987822,
      "capex_yoy": 68.4367523226548
+    },
+    {
+     "end": "2026-09-30",
+     "capex": 77.259,
+     "ocf": 42.422,
+     "fcf": -34.837,
+     "capex_ocf": 182.12012634953564,
+     "coverage": 16.603193376700176,
+     "capex_yoy": 120.14247043738426
     }
    ],
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018724&type=10-Q"
@@ -4028,8 +4032,8 @@
   {
    "name": "外資動向／新台幣",
    "status": "warn",
-   "value": "外資單日 -688 億、近 3 日 -609 億；匯率 5 日 +0.14",
-   "date": "2026-10-29",
+   "value": "外資單日 -1125 億、近 3 日 -1653 億；匯率 5 日 +0.14",
+   "date": "2026-10-30",
    "rule": "轉佳：匯率止貶且外資轉買；警訊：外資賣超且新台幣貶值"
   },
   {
