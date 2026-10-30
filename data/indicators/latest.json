@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-30T06:16+08:00",
+ "generated_at": "2026-10-30T14:10+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3734,6 +3734,13 @@
    "mtd_pct": -31.421472408544815,
    "url": "https://finance.yahoo.com/quote/CRWV"
   },
+  "NBIS": {
+   "name": "Nebius",
+   "date": "2026-10-29",
+   "close": 171.99000549316406,
+   "mtd_pct": -25.955740314695774,
+   "url": "https://finance.yahoo.com/quote/NBIS"
+  },
   "IREN": {
    "name": "IREN",
    "date": "2026-10-29",
@@ -4000,7 +4007,7 @@
  },
  "odds": {
   "title": "Which party will win the House in 2026?",
-  "dem_house": 92.5,
+  "dem_house": 93.5,
   "url": "https://polymarket.com/event/which-party-will-win-the-house-in-2026"
  },
  "lights": [
