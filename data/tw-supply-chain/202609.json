@@ -18,15 +18,14 @@
    },
    "income_ytd": {
     "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 803.36,
-    "gross_margin_pct": 21.61,
-    "op_margin_pct": 11.71,
-    "eps": 11.7,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 31.1
+    "season": 3,
+    "months_covered": 9,
+    "revenue_bn": 1329.86,
+    "gross_margin_pct": 24.48,
+    "op_margin_pct": 14.99,
+    "eps": 17.85,
+    "published": "1151101"
+   }
   },
   "8046": {
    "name": "南電",
@@ -41,18 +40,7 @@
     "ytd_yoy_pct": 41.79,
     "note": "因受市場需求成長影響。",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 247.53,
-    "gross_margin_pct": 20.73,
-    "op_margin_pct": 17.18,
-    "eps": 5.53,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 32.3
+   }
   },
   "3189": {
    "name": "景碩",
@@ -67,18 +55,7 @@
     "ytd_yoy_pct": 33.64,
     "note": "-",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 236.01,
-    "gross_margin_pct": 23.77,
-    "op_margin_pct": 10.89,
-    "eps": 3.74,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 23.2
+   }
   },
   "2383": {
    "name": "台光電",
@@ -96,15 +73,14 @@
    },
    "income_ytd": {
     "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 803.42,
-    "gross_margin_pct": 32.03,
-    "op_margin_pct": 24.72,
-    "eps": 42.46,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 51.6
+    "season": 3,
+    "months_covered": 9,
+    "revenue_bn": 1412.27,
+    "gross_margin_pct": 34.47,
+    "op_margin_pct": 27.3,
+    "eps": 82.92,
+    "published": "1151101"
+   }
   },
   "6274": {
    "name": "台燿",
@@ -145,18 +121,7 @@
     "ytd_yoy_pct": 50.07,
     "note": "受惠於漲價效應和AI相關需求成長",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 206.73,
-    "gross_margin_pct": 17.33,
-    "op_margin_pct": 10.99,
-    "eps": 4.39,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 51.1
+   }
   },
   "2327": {
    "name": "國巨",
@@ -171,18 +136,7 @@
     "ytd_yoy_pct": 36.29,
     "note": "-",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 826.22,
-    "gross_margin_pct": 38.32,
-    "op_margin_pct": 25.85,
-    "eps": 8.48,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 19.9
+   }
   },
   "2492": {
    "name": "華新科",
@@ -197,18 +151,7 @@
     "ytd_yoy_pct": 25.75,
     "note": "主要受惠於中國大陸十一長假前出貨動能增強,及AI/資料中心及汽車電子等應用需求強勁,產品組合與定價持續優化。",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 208.49,
-    "gross_margin_pct": 19.38,
-    "op_margin_pct": 9.02,
-    "eps": 4.93,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 34.1
+   }
   },
   "6173": {
    "name": "信昌電",
@@ -249,18 +192,7 @@
     "ytd_yoy_pct": 71.17,
     "note": "因客戶需求增加,使營收成長",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 981.59,
-    "gross_margin_pct": 31.17,
-    "op_margin_pct": 25.97,
-    "eps": 44.54,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 20.4
+   }
   },
   "3324": {
    "name": "雙鴻",
@@ -301,18 +233,7 @@
     "ytd_yoy_pct": 47.12,
     "note": "因客戶端需求成長，致本月較去年同期增加百分比達50%以上。",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 125.8,
-    "gross_margin_pct": 44.69,
-    "op_margin_pct": 35.34,
-    "eps": 25.33,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 50.9
+   }
   },
   "8996": {
    "name": "高力",
@@ -327,18 +248,7 @@
     "ytd_yoy_pct": 120.78,
     "note": "說明:本年累計營收較去年同期增加120.78%，主要係板式熱交換器及熱能產品年度營收分別較去年同期增加19.94%及163.69%所致",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 57.28,
-    "gross_margin_pct": 27.8,
-    "op_margin_pct": 17.58,
-    "eps": 8.69,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 30.7
+   }
   }
  }
 }
