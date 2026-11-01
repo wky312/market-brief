@@ -98,15 +98,14 @@
    },
    "income_ytd": {
     "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 243.55,
-    "gross_margin_pct": 27.83,
-    "op_margin_pct": 21.29,
-    "eps": 12.4,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 47.4
+    "season": 3,
+    "months_covered": 9,
+    "revenue_bn": 423.04,
+    "gross_margin_pct": 31.69,
+    "op_margin_pct": 25.42,
+    "eps": 25.41,
+    "published": "1151101"
+   }
   },
   "6213": {
    "name": "聯茂",
@@ -166,18 +165,7 @@
     "ytd_yoy_pct": 29.28,
     "note": "主要是AI應用需求增加，致營收成長。",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 23.92,
-    "gross_margin_pct": 28.63,
-    "op_margin_pct": 21.45,
-    "eps": 2.98,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 35.7
+   }
   },
   "3017": {
    "name": "奇鋐",
@@ -207,18 +195,7 @@
     "ytd_yoy_pct": 72.39,
     "note": "AI伺服器液冷散熱系統市佔率持續攀升",
     "published": "1151017"
-   },
-   "income_ytd": {
-    "year": 2026,
-    "season": 2,
-    "months_covered": 6,
-    "revenue_bn": 172.52,
-    "gross_margin_pct": 29.03,
-    "op_margin_pct": 16.87,
-    "eps": 23.01,
-    "published": "1151031"
-   },
-   "recent_vs_ytd_avg_pct": 13.5
+   }
   },
   "3653": {
    "name": "健策",
