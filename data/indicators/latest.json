@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-03T00:26+08:00",
+ "generated_at": "2026-11-03T03:41+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -2120,13 +2120,9 @@
   "DBAA": {
    "label": "Baa 公司債殖利率",
    "unit": "%",
-   "date": "2026-10-29",
+   "date": "2026-10-30",
    "value": 6.47,
    "history": [
-    [
-     "2026-04-24",
-     6.01
-    ],
     [
      "2026-04-27",
      6.05
@@ -2641,6 +2637,10 @@
     ],
     [
      "2026-10-29",
+     6.47
+    ],
+    [
+     "2026-10-30",
      6.47
     ]
    ],
@@ -3658,21 +3658,21 @@
   "CRWV": {
    "name": "CoreWeave",
    "date": "2026-11-02",
-   "close": 52.875999450683594,
+   "close": 50.38999938964844,
    "mtd_pct": 0.0,
    "url": "https://finance.yahoo.com/quote/CRWV"
   },
   "NBIS": {
    "name": "Nebius",
    "date": "2026-11-02",
-   "close": 150.17999267578125,
+   "close": 141.69500732421875,
    "mtd_pct": 0.0,
    "url": "https://finance.yahoo.com/quote/NBIS"
   },
   "IREN": {
    "name": "IREN",
    "date": "2026-11-02",
-   "close": 23.457700729370117,
+   "close": 22.06839942932129,
    "mtd_pct": 0.0,
    "url": "https://finance.yahoo.com/quote/IREN"
   }
@@ -3935,7 +3935,7 @@
  },
  "odds": {
   "title": "Which party will win the House in 2026?",
-  "dem_house": 94.5,
+  "dem_house": 95.5,
   "url": "https://polymarket.com/event/which-party-will-win-the-house-in-2026"
  },
  "lights": [
