@@ -24,7 +24,7 @@
     "gross_margin_pct": 24.48,
     "op_margin_pct": 14.99,
     "eps": 17.85,
-    "published": "1151103"
+    "published": "1151104"
    }
   },
   "8046": {
@@ -55,6 +55,16 @@
     "ytd_yoy_pct": 33.64,
     "note": "-",
     "published": "1151017"
+   },
+   "income_ytd": {
+    "year": 2026,
+    "season": 3,
+    "months_covered": 9,
+    "revenue_bn": 381.41,
+    "gross_margin_pct": 27.65,
+    "op_margin_pct": 15.17,
+    "eps": 8.38,
+    "published": "1151104"
    }
   },
   "2383": {
@@ -79,7 +89,7 @@
     "gross_margin_pct": 34.47,
     "op_margin_pct": 27.3,
     "eps": 82.92,
-    "published": "1151103"
+    "published": "1151104"
    }
   },
   "6274": {
