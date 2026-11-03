@@ -77,7 +77,8 @@ SEC 區塊預設關閉（SEC 要求附聯絡 email）；要開啟請在 GitHub r
 
 `daily-collect.yml` 每天約 4 次（台北 08:30／14:30／17:30／21:30，GitHub 排程會延遲）及 `digests/**` 有 push 時：收集 → `fetch_indicators.py` → `build_live.py` → 提交 → 用 `VERCEL_TOKEN` 直接 `vercel deploy --prod`。
 需要 GitHub secrets：`SEC_CONTACT`（已設）、`VERCEL_TOKEN`（沒設就只收集不部署）。每日摘要會原樣上網並標「AI 整理、未經人工審閱」。
-**週報本體（index.html、YYYY-Www.html）仍維持：先預覽、使用者同意才上線。** 但注意 CI 部署會把 repo 內當下的 `site/` 全部上線，所以未經同意的週報不要 push 到 master。
+**自動週報（2026-11-03 起，使用者同意免審閱、可以有錯、標示清楚即可）**：同一個 workflow 的「自動週報」步驟跑 `scripts/build_weekly_auto.py`，每次產生上週與本週兩頁 `site/YYYY-Www.html`（數字＋AI 每日摘要＋新聞標題＋月營收＋行事曆，頁面有 `<!-- auto-weekly -->` 標記與「自動產生・未經人工審閱」橫幅），並讓 `site/index.html` 指向最新一期（本週有 2 個以上交易日用本週，否則用上週）。
+**人工週報**（`scripts/weekly_specs.py` + `build_weekly.py`，逐項查證）沒有 auto 標記，自動流程不會覆蓋；使用者要的話再說「做本週市場週報」。人工版與自動版並存，往期清單會標「人工」「自動」。CI 部署會把 repo 內當下的 `site/` 全部上線。
 燈號門檻在 `fetch_indicators.py` 的 `lights()`。簡報來源（復華 00418A 內部資料）不得在公開頁面引用或標示。
 
 ## 每週流程

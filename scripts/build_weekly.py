@@ -104,28 +104,34 @@ def revenue_table(ym_label):
     d = json.loads((ROOT / 'data' / 'tw-supply-chain' / f'{ym_label}.json').read_text(encoding='utf-8'))['companies']
     th = lambda t, a, p: f'<th style="text-align:{a};padding:{p};font-size:11.5px;font-weight:500;color:{MUTED};letter-spacing:0.08em">{t}</th>'  # noqa: E731
     m = int(ym_label[4:])
+    months = next((c['income_ytd']['months_covered'] for c in d.values() if c.get('income_ytd')), 6)
+    gm_label = {3: '第一季', 6: '上半年', 9: '前三季', 12: '全年'}.get(months, f'1–{months} 月')
     rows, last = [], None
     for code, c in d.items():
+        if 'revenue' not in c:
+            continue
         r, inc = c['revenue'], c.get('income_ytd') or {}
         theme = c['theme'] if c['theme'] != last else ''
         border = 'border-top:1px solid #D9D2C3;' if theme and last else ''
         last = c['theme']
         pct = lambda v: (up if v >= 0 else dn)(f'{v:+.1f}%')  # noqa: E731
+        odd = f' <span style="{MONO};font-size:11px;color:#8A4B00">{int(r["ym"][4:])} 月</span>' if r.get('ym') and r['ym'] != ym_label else ''  # 上市上櫃公布月份不同步時標出
+        gm = f'{inc["gross_margin_pct"]:.1f}%' if inc.get('gross_margin_pct') is not None else '—'
         rows.append(
             f'<tr style="border-bottom:1px solid #ECE7DC;{border}"><td style="padding:11px 12px 11px 0"><span style="font-weight:500">{e(c["name"])}</span> '
             f'<span style="{NUM};font-size:12px;color:{MUTED}">{code}</span></td><td style="padding:11px 12px;font-size:13px;color:{MUTED}">{e(theme)}</td>'
-            f'<td style="padding:11px 12px;text-align:right;{NUM}">{r["month_bn"]:.1f}</td>'
+            f'<td style="padding:11px 12px;text-align:right;{NUM}">{r["month_bn"]:.1f}{odd}</td>'
             f'<td style="padding:11px 12px;text-align:right;{NUM}">{pct(r["yoy_pct"])}</td>'
             f'<td style="padding:11px 12px;text-align:right;{NUM}">{pct(r["ytd_yoy_pct"])}</td>'
-            f'<td style="padding:11px 0 11px 12px;text-align:right;{NUM}">{inc.get("gross_margin_pct", 0):.1f}%</td></tr>')
+            f'<td style="padding:11px 0 11px 12px;text-align:right;{NUM}">{gm}</td></tr>')
     return (f'<div style="display:flex;flex-direction:column;gap:14px;padding-top:28px">'
             f'<h3 style="{SERIF};font-size:20px;font-weight:700;letter-spacing:0.02em">台灣供應鏈月營收與毛利率</h3>'
             f'<div style="overflow-x:auto;border-top:2px solid #16202B;border-bottom:1px solid #16202B"><table class="tw" style="border-collapse:collapse;width:100%;min-width:620px;font-size:14px">'
             f'<thead><tr style="border-bottom:1px solid #16202B">{th("公司", "left", "10px 12px 10px 0")}{th("主題", "left", "10px 12px")}{th(f"{m} 月營收（億元）", "right", "10px 12px")}'
-            f'{th("年增", "right", "10px 12px")}{th(f"1–{m} 月累計年增", "right", "10px 12px")}{th("上半年毛利率", "right", "10px 0 10px 12px")}</tr></thead>'
+            f'{th("年增", "right", "10px 12px")}{th(f"1–{m} 月累計年增", "right", "10px 12px")}{th(gm_label + "毛利率", "right", "10px 0 10px 12px")}</tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>'
-            f'<p style="font-size:12.5px;color:{MUTED};line-height:1.7">資料：證交所、櫃買中心開放資料 {TAG1}。月營收單位為新台幣億元；毛利率為「上半年累計」（損益表是年度累計，季別=2 即 1–6 月），'
-            f'Q3 財報要到 11 月中旬前才會公布，不能與月營收年增直接比較。</p></div>')
+            f'<p style="font-size:12.5px;color:{MUTED};line-height:1.7">資料：證交所、櫃買中心開放資料 {TAG1}。月營收單位為新台幣億元；毛利率為「{gm_label}累計」（損益表是年度累計，季別=2 即 1–6 月、季別=3 即 1–9 月），'
+            f'新一季財報公布前，不能與月營收年增直接比較。標示橘色月份的列，是該公司（多為上櫃）尚未更新到本月。</p></div>')
 
 
 def sec_themes(iss):
@@ -167,8 +173,8 @@ def sec_sources(iss):
     return section(6, '資料來源', inner)
 
 
-def build(week):
-    iss = ISSUES[week]
+def page(week, iss, body):
+    """沿用 W40 的刊頭與頁尾，組成完整 HTML。iss 需有 desc、lead、span、asof、footer_notes。"""
     t = TEMPLATE.read_text(encoding='utf-8')
     pre, rest = t.split('  <div style="padding:8px clamp(24px,6vw,64px) 56px;', 1)
     foot = rest[rest.index('  <footer'):]
@@ -180,9 +186,14 @@ def build(week):
     notes = ''.join(f'    <p>{n}</p>\n' for n in iss['footer_notes'])
     foot = re.sub(r'(<p>本頁為公開資訊整理.*?</p>\n)(.*?)(  </footer>)',
                   lambda m: m.group(1) + '    <p>標示「二手」者，代表引自媒體或彙整網站，尚未逐字對照原始文件。</p>\n' + notes + m.group(3), foot, count=1, flags=re.S)
+    return pre + '  <div style="padding:8px clamp(24px,6vw,64px) 56px;display:flex;flex-direction:column">\n\n' + body + '\n  </div>\n\n' + foot
+
+
+def build(week):
+    iss = ISSUES[week]
     body = ''.join((sec_three(iss), sec_numbers(iss), sec_changes(iss), sec_themes(iss), sec_upcoming(iss), sec_sources(iss)))
     out = ROOT / 'site' / f'{week}.html'
-    out.write_text(pre + '  <div style="padding:8px clamp(24px,6vw,64px) 56px;display:flex;flex-direction:column">\n\n' + body + '\n  </div>\n\n' + foot, encoding='utf-8')
+    out.write_text(page(week, iss, body), encoding='utf-8')
     print(f'{out.name}: {out.stat().st_size:,} bytes')
 
 

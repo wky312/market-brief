@@ -60,6 +60,10 @@
 
 - ⚠️ `data/tw-supply-chain/202608.json` 的上櫃公司（台燿、信昌電、雙鴻）數值與 9 月檔相同，疑似月份輪替時被覆蓋，8 月檔不可信（9 月檔月增率與 W40 的 8 月數字吻合）。待查 `fetch_tw_supply_chain.py`。
 
+## 自動週報（2026-11-03 新增）
+
+`scripts/build_weekly_auto.py`（由 daily-collect.yml 呼叫）自動產生 W44 起的週報，見 `CLAUDE.md`。人工週報 W41–W43 在 `weekly_specs.py`。上市／上櫃月營收月份不同步的 bug 已修（每家用自己的資料年月）；`202608.json` 的上櫃數字仍是錯的（已無法重抓）。
+
 ## 待辦
 
 **需要使用者動手**

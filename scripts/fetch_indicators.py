@@ -127,7 +127,7 @@ def flows(today):
     """逐日累積到 data/indicators/flows.json（單位：億元），月初到今天缺的日期補抓。"""
     path = OUT / 'flows.json'
     store = load(path, {})
-    d = today.replace(day=1)
+    d = min(today.replace(day=1), today - dt.timedelta(days=21))  # 跨月的週也要補齊
     while d <= today:
         key = d.isoformat()
         if d.weekday() < 5 and key not in store:

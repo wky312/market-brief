@@ -76,9 +76,11 @@ def main():
             market, r = rev[code]
             item['market'] = market
             ym_roc = r['資料年月']  # 例如 11508
-            ym = ym or f"{int(ym_roc[:-2]) + 1911}{ym_roc[-2:]}"
+            # 上市與上櫃公布月份可能不同步（月初到 10 日前各自更新）：每家用自己那筆的年月，檔名才用第一家的
+            own_ym = f"{int(ym_roc[:-2]) + 1911}{ym_roc[-2:]}"
+            ym = ym or own_ym
             item['revenue'] = {
-                'ym': ym,
+                'ym': own_ym,
                 'month_bn': round(num(r['營業收入-當月營收']) / 1e5, 2),   # 千元 → 億元
                 'mom_pct': round(num(r['營業收入-上月比較增減(%)']), 2),
                 'yoy_pct': round(num(r['營業收入-去年同月增減(%)']), 2),

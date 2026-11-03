@@ -4,7 +4,8 @@ name: daily-collect
 #   收集官方公告、行情、新聞標題 → inbox/、data/；抓拆彈指標 → data/indicators/；
 #   重建 site/live.html（儀表板）並用 Vercel token 直接部署正式站。
 # 為什麼多次：GitHub 排程常延遲數小時；Fed 聲明（台北凌晨）、美債與美股（台北夜間）也要即時反映。
-# 週報（site/index.html、site/YYYY-Www.html）不會被自動改動；只有 live.html 自動上線。
+# 自動上線：live.html（儀表板）與自動週報（上週與本週，標示「自動產生・未經人工審閱」）；index.html 指向最新一期。
+# 人工做的週報（頁面沒有 auto-weekly 標記）不會被覆蓋。
 # 需要 secrets：SEC_CONTACT（SEC 要求的聯絡 email）、VERCEL_TOKEN（沒設就只收集、不部署）。
 on:
   schedule:
@@ -62,11 +63,17 @@ jobs:
       - name: 重建儀表板頁面
         run: python scripts/build_live.py
 
+      # 自動週報：上週與本週各一頁（site/YYYY-Www.html），沒有人工審閱；人工做的週報（沒有 auto-weekly 標記）不會被覆蓋。
+      # 同時把 site/index.html 指向最新一期。
+      - name: 自動週報
+        continue-on-error: true
+        run: python scripts/build_weekly_auto.py
+
       - name: 提交變更
         run: |
           git config user.name "market-brief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add inbox data site/live.html
+          git add inbox data site
           if git diff --cached --quiet; then
             echo "沒有新資料"
           else
