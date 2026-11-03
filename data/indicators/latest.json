@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-03T10:01+08:00",
+ "generated_at": "2026-11-03T10:03+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3933,7 +3933,11 @@
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=10-Q"
   }
  },
- "odds": null,
+ "odds": {
+  "title": "Which party will win the House in 2026?",
+  "dem_house": 94.5,
+  "url": "https://polymarket.com/event/which-party-will-win-the-house-in-2026"
+ },
  "lights": [
   {
    "name": "美國 10 年期殖利率",
@@ -3978,7 +3982,5 @@
    "rule": "轉佳：2027 會期出現費率與併網規則。無免費資料源"
   }
  ],
- "failures": [
-  "Polymarket 期中選舉：SSLError HTTPSConnectionPool(host='gamma-api.polymarket.com', port=443): Max retries exceeded with url: /public-search?q=which+pa"
- ]
+ "failures": []
 }
