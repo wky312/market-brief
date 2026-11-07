@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-07T21:24",
+ "generated_at": "2026-11-07T23:51",
  "items": [
   {
    "topic": "輝達與 AI 供應鏈",
@@ -28,10 +28,18 @@
   {
    "topic": "輝達與 AI 供應鏈",
    "lang": "zh",
-   "title": "輝達力推新方案！良率.成本為量產關鍵 | 民視新聞網 - LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iVXpmZjhFS1pjQTNwZ0V1UnRYS1l1a3lHUU5oVHJnTHBabGF3al9PVzJyWENpeWgtbjJaTTZvb3dKaXB6UllSQzAyZnFxRjNjT0tCTnln?oc=5",
-   "source": "LINE TODAY",
-   "time": "2026-11-07T13:21+08:00"
+   "title": "輝達要求台積電進軍先進記憶體市場？傳組建 3D DRAM 產線解 AI 缺貨荒 - TechNews 科技新報",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xOEY5Ul84YzdKZ0NvS0RsM2g4UkhDM1RYYmJsLVA0djBSUmxXNk5pOUIzejE3UmNQeks5V1dWMEtLNWVvRTBQUnpGLVlENkNfQTZvVVltWF9hRkk?oc=5",
+   "source": "TechNews 科技新報",
+   "time": "2026-11-07T09:07+08:00"
+  },
+  {
+   "topic": "輝達與 AI 供應鏈",
+   "lang": "zh",
+   "title": "CPO成本高、良率仍待突破！輝達傳轉向NPO 台廠供應鏈布局曝 - TVBS新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1taUxPTW9iQXpLOHl1WURTc0dmREsxVzVEeUw5ckxBXzlULWVZcG0wWl9KQ3dUWlo5SmZEOWFpVXpUWHVGQWo3LUtMNGJkSWc?oc=5",
+   "source": "TVBS新聞網",
+   "time": "2026-11-07T09:05+08:00"
   },
   {
    "topic": "輝達與 AI 供應鏈",
@@ -40,14 +48,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2IzamR3TThOYTA1MUJEaFpXVkwxd0JJRkhwRWpvZUJ4cUtmY1NoaDVMZDJJT29kd0piYnBQZF9SeDVjNEZadjZURHhzZllLbDRlMVBUU3NEOU1pX0otWUxneWVzaGp0dU54OXNHUUZnTURYcDJ0ZkFDeWdpR0JMRGxBdw?oc=5",
    "source": "CMoney投資網誌",
    "time": "2026-11-07T12:02+08:00"
-  },
-  {
-   "topic": "輝達與 AI 供應鏈",
-   "lang": "zh",
-   "title": "輝達下一步瞄準記憶體！傳找台積電操刀3D DRAM 挑戰三星、SK海力士 - FTNN 新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MUjN6N0FMdlhNU0FnTFBjWXJvMDlteDV2dF9RSlYybzRBdXhCX3NFVWh5UzBQa1g5Q3FwRnNXLUdNSksybGlUUjdINA?oc=5",
-   "source": "FTNN 新聞網",
-   "time": "2026-11-07T10:26+08:00"
   },
   {
    "topic": "半導體關稅",
@@ -68,6 +68,14 @@
   {
    "topic": "半導體關稅",
    "lang": "zh",
+   "title": "美民主黨掌控國會難撼川普關稅政策！電動車補貼、AI監管成新焦點 - 鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vZUZtN1RHbXFjVHFhc2JDby1CZE1xU1BNTE00M1lUaEVYdGdfM2RHaEo0b0tsNFlLVEhxcGppQjM2VkxOYW9kWWVPLVRjRTg?oc=5",
+   "source": "鉅亨網",
+   "time": "2026-11-07T21:10+08:00"
+  },
+  {
+   "topic": "半導體關稅",
+   "lang": "zh",
    "title": "川普關稅解放日慘況再現？台指期夜盤暴跌近3千點、台積電期貨夜盤快跌停| 財經 - Newtalk新聞",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94dlNRcUdmUnhVSHVsajY4TmxJaVluRV95RjZiVHNCbEJyQk40OU1zYUNhOU5PX0g0U0ZiX013aDZ5STBfQXdjSWVHYTVnaWEzX2dVR0N0VFF4QzA?oc=5",
    "source": "Newtalk新聞",
@@ -76,26 +84,18 @@
   {
    "topic": "半導體關稅",
    "lang": "zh",
+   "title": "傳民主黨擬推翻川普關稅協定 經長：應不至於如此 - 自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvMThFX2JVWUVMcTJ6YUF4cGpZVmY4SVI0YUdHZnI5eEFSZFNLQmFGMC1HS2Z1VFVEOThWSFQ1dmkyUm9qQ2NaNThFLW9yODhiaGRUOHpPSE8?oc=5",
+   "source": "自由時報",
+   "time": "2026-11-06T22:02+08:00"
+  },
+  {
+   "topic": "半導體關稅",
+   "lang": "zh",
    "title": "美國共和黨大敗後産業政策會變嗎？ - 日經中文網",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkE5TU9qSzJGVldTeE5PTE8xT19wVklYVGI4ZjU5VGFDZlc1cm1ITl9va21PajA3azlMbE5uNXBLT1pGYmwwSGllcEQyOHA2Rm9wdG5UVFF5bUM4Z1FxSWUxNXlxLUt3RVB0U2szam54d3NId1lpZ2tCbmd0aTlfLURCT29fel9KSThQUWxKaUJxZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1JGZWx3YU1HbExXZmlSWHJ3dkRBcU5xUDh1LVlpa0lFQk91aENsMFRMNExlQ2o0cHVfZFAwR09QR1ZjdFZzd2xHaEp3QzdmQXJVaXNjekZmamtmdlNfYi1GUExHZTNuWHFRblYyX1hnV19NcWtlU2dlQmdKOFpreVNIOFNIeVlhNGxydkdreDlib1pWTkFLcGZoM1M?oc=5",
    "source": "日經中文網",
    "time": "2026-11-06T05:01+08:00"
-  },
-  {
-   "topic": "半導體關稅",
-   "lang": "zh",
-   "title": "〈分析〉期中選舉後全球經濟3大利多 智庫：關稅、能源、Fed...川普受制才好 - 鉅亨網",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ba2t6bC12eHZrczNaLVBGcHdoR2ttNXUzdGdPdDBuY2lTcjRtNFNlU2trWUNLZEZza29vdVBJdzdYR3c1cEtmV2ZIVWQzVHc?oc=5",
-   "source": "鉅亨網",
-   "time": "2026-11-06T07:53+08:00"
-  },
-  {
-   "topic": "半導體關稅",
-   "lang": "zh",
-   "title": "《美股法說》Rockwell獲利轉強 AI自動化商機擴大 - 台視全球資訊網",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0ptLXFfd2t4VnFjenBQZUE1WkZPRXZBMTRTSWh3QXpqOXA2b0NKajlaM0NpRHVWUE1paEIxa0dLVmRuTng0WVYyd1RfTDZZSkNQbXJzUnhtQ0diVGxBaXNYS1QtdHF3bU9YRnE0ZlRrbDBmd0xpczNZazNrT1A4M1ZFeXdxbUVmTEtGUmNCeEdCbzM1UTktUkhJazhTOW05OXB3QkVHVEwtSjA?oc=5",
-   "source": "台視全球資訊網",
-   "time": "2026-11-06T15:54+08:00"
   },
   {
    "topic": "聯準會",
@@ -108,14 +108,6 @@
   {
    "topic": "聯準會",
    "lang": "zh",
-   "title": "美國非農暴增16.5萬人！Fed升息機率衝8成 台股失守4萬再添利率變數 - Yahoo股市",
-   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPRU1ERWdrU09zWDhkeHRLT2FuZTB3RE5XdFJ6ZlVzS1BHclVGeWtmelM2NWNYLTBTZUJEMEpRSGVpbENCUW5saGVrTUVQV2g2UmJ4NV9yZ2RmbUF6NW43RFNVcDNZYUZxLV9CTEhfbC1RNm4tUlhiemNvY2h3ZDNhMTNsVzZKclp6SWpYd2kxZVVJa0IzS2Y0YmNueFA0MFpBSjJqaG01UUFaRkdYNHZRSDZNM2tiY3FTcUZxbzZvMEtJbE1jNC11cGJUWTFSV05tZEp2bmRac3EyQkM1Sk9oY3gzeS1ValpSdVl2XzZkYU45SFhOdzY1YURCRGk3RmpOLXktTU9KVUsxRUwwT1JrVzBYcnpxUnhORHNXamFNU093N1o2cmR4NXlEdjRCTkpuMy1XRm50cmRxVmhrUlNpYWRmcjMtdHdkZllqdFNLYVdVaTBrd3VTTC1JOER1dXRvM1F3ZWE5MXR6N0lLbDJuanFlMmxBMS1jMktzWVNnVDJtSzVJeXhKZnJBOHMzUm5wZlRKY2RR?oc=5",
-   "source": "Yahoo股市",
-   "time": "2026-11-07T11:10+08:00"
-  },
-  {
-   "topic": "聯準會",
-   "lang": "zh",
    "title": "美國非農暴增 16.5 萬人！Fed 升息機率近 80% 、比特幣守 7.5 萬 - 區塊客",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUxZRU52bmJiaHdIQ19UbktYc0JJSGdDVHhiUUh1amQwRXJYZFJ5Z2F1RGlDMS1ZNnZsbmlrVTRuSENJM3NOYlA2OHJ6NkNsT3ZTaENqbF9ZX1FNeldnRnlmbmQ3NzJiRWMxa1pJUVVHSVRLc05LWWg3SVdyMmI5R3JHalpDNVJjWFV6RnpR?oc=5",
    "source": "區塊客",
@@ -124,10 +116,10 @@
   {
    "topic": "聯準會",
    "lang": "zh",
-   "title": "美國10月CPI預估月增0.3%，牽動聯準會升息判斷的關鍵一週 - BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xTkRaVE1kWEd5YjRPT0RQZk5mNG5vN2VMb2tMaUdFUU1oX1pkYUc4M2EzRlpHN3AweTF5WmgwMDZhMGowUm16RWtxdG9HM1lMd08xMXBZbmI4WXlBRFFVV0FnN3Jya19PeGdjdlZWWkFldXBkMEg3OXVB?oc=5",
-   "source": "BigGo 財經",
-   "time": "2026-11-07T14:35+08:00"
+   "title": "美國非農暴增16.5萬人！Fed升息機率衝8成 台股失守4萬再添利率變數 - Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPRU1ERWdrU09zWDhkeHRLT2FuZTB3RE5XdFJ6ZlVzS1BHclVGeWtmelM2NWNYLTBTZUJEMEpRSGVpbENCUW5saGVrTUVQV2g2UmJ4NV9yZ2RmbUF6NW43RFNVcDNZYUZxLV9CTEhfbC1RNm4tUlhiemNvY2h3ZDNhMTNsVzZKclp6SWpYd2kxZVVJa0IzS2Y0YmNueFA0MFpBSjJqaG01UUFaRkdYNHZRSDZNM2tiY3FTcUZxbzZvMEtJbE1jNC11cGJUWTFSV05tZEp2bmRac3EyQkM1Sk9oY3gzeS1ValpSdVl2XzZkYU45SFhOdzY1YURCRGk3RmpOLXktTU9KVUsxRUwwT1JrVzBYcnpxUnhORHNXamFNU093N1o2cmR4NXlEdjRCTkpuMy1XRm50cmRxVmhrUlNpYWRmcjMtdHdkZllqdFNLYVdVaTBrd3VTTC1JOER1dXRvM1F3ZWE5MXR6N0lLbDJuanFlMmxBMS1jMktzWVNnVDJtSzVJeXhKZnJBOHMzUm5wZlRKY2RR?oc=5",
+   "source": "Yahoo股市",
+   "time": "2026-11-07T11:10+08:00"
   },
   {
    "topic": "聯準會",
@@ -136,6 +128,14 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nOGRiUHVqQXQxNDJhZVduc0hUa3NYUVJrUlpSc2NBUXZ1OEhrQ2wtZlotN2lIMVNCLWxqTmQ1cW94QnFJRTJXcngwN3VGRFpKZ185aXlYazVGTkxOQjNF?oc=5",
    "source": "工商時報",
    "time": "2026-11-07T08:19+08:00"
+  },
+  {
+   "topic": "聯準會",
+   "lang": "zh",
+   "title": "美國10月CPI預估月增0.3%，牽動聯準會升息判斷的關鍵一週 - BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xTkRaVE1kWEd5YjRPT0RQZk5mNG5vN2VMb2tMaUdFUU1oX1pkYUc4M2EzRlpHN3AweTF5WmgwMDZhMGowUm16RWtxdG9HM1lMd08xMXBZbmI4WXlBRFFVV0FnN3Jya19PeGdjdlZWWkFldXBkMEg3OXVB?oc=5",
+   "source": "BigGo 財經",
+   "time": "2026-11-07T14:35+08:00"
   },
   {
    "topic": "聯準會",
@@ -164,14 +164,6 @@
   {
    "topic": "CPU",
    "lang": "zh",
-   "title": "AI 狂潮急煞車？監管陰影與財測疑雲，重擊全球晶片股狂瀉 - CMoney投資網誌",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLXlHZGZ1bkdSR2loOFRoQ0x6TEo0LV8ybXR5bkVCekcwSk05YTVOWVZ5SGduMTZlb1J6ZFdoTHkzX2stT0VIQ25hQVE4Zjh0VnZocHpWdWZOU2VQZS1UeDR6S0x3VjM5dTRrbWJObFBST3JzUWRTaU9ER1VocXRIU095dldnbXBYbWJHVHlnbHctU2ZXUmRCRkNGdG9mc045OVNKNDlDMXF5Z0RjLUxIYWtQdDNSN0NFTk1IcHg1Y0o1SDJvVkdJVmo5TGNKUzQ?oc=5",
-   "source": "CMoney投資網誌",
-   "time": "2026-11-05T22:00+08:00"
-  },
-  {
-   "topic": "CPU",
-   "lang": "zh",
    "title": "Intel Corp(INTC)股票11月5日盤中下跌6.30%：真相來了 - TradingKey",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUdqcUFrOGRONFRqUndKdG1SZlRFbWxQa1d3SW5PV0daLWZWWlA5LXdqSzY0dFhfZF9ialZnOWtvUHR6RDdJVXZuSGQzRHBlWkRHT3dFbXRzVWJrVjNpZ056bzJvYXAxbTRZNGdHdkZJY2xzX2dmOGZhejE0VUFJTHF3ZXpEUGhaTUJVbWVFTl9ORUgtMUE?oc=5",
    "source": "TradingKey",
@@ -184,6 +176,14 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuX1F6b0QwaWZFamNtTTZ4b180ZGlrbFFJM2tvOGliTy1MQV9pUHRGLU93X3BDUXZqNUlzb09mYTVSdWM5dVU3cXhKeENCZlR3TW0zaEFXUENyb2UyLXJpX1dlbW4?oc=5",
    "source": "民報",
    "time": "2026-11-07T08:33+08:00"
+  },
+  {
+   "topic": "記憶體",
+   "lang": "zh",
+   "title": "輝達點名台積電操刀3D DRAM 記憶體供應鏈版圖恐重洗 - BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13RnM0TWVmNEpEWnV0V2E4S1M5VlYyR1lidEFqeDIxM1B6YWZ4SzF4ekl3MWxyQU1VWlV3X3B5MWNVM3V0WG9PQU16YTN3d2kwUmpJTm94ZXFTZjZhRjQ5c0ZBaEloT2NWcTlweTZCMUZJOUZ1RlhyRGRn?oc=5",
+   "source": "BigGo 財經",
+   "time": "2026-11-06T23:25+08:00"
   },
   {
    "topic": "記憶體",
@@ -208,14 +208,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUV0xSLXBNSVY1NWxnNENPRzJySE5HUU5lbFJBb3lsc21WZ2xseFIxOUtHRkNUdUtKTjdJcmJEZXJVV1lnLVN0dUdpR2dIWkpmY3pxZnRWMWw?oc=5",
    "source": "Techritual",
    "time": "2026-11-06T03:24+08:00"
-  },
-  {
-   "topic": "記憶體",
-   "lang": "zh",
-   "title": "輝達點名台積電操刀3D DRAM 記憶體供應鏈版圖恐重洗 - BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13RnM0TWVmNEpEWnV0V2E4S1M5VlYyR1lidEFqeDIxM1B6YWZ4SzF4ekl3MWxyQU1VWlV3X3B5MWNVM3V0WG9PQU16YTN3d2kwUmpJTm94ZXFTZjZhRjQ5c0ZBaEloT2NWcTlweTZCMUZJOUZ1RlhyRGRn?oc=5",
-   "source": "BigGo 財經",
-   "time": "2026-11-06T23:25+08:00"
   },
   {
    "topic": "記憶體",
@@ -316,10 +308,18 @@
   {
    "topic": "ABF 載板",
    "lang": "zh",
-   "title": "美AI資料中心審批恐限縮 PCB慘遭血洗 - 自由財經",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WbHdUVHF1VXB3dnlaaG4taFNoQjRqYzJ3WFcyVTc5S1k2OE1vaFVJN0FiYTFRUUhBZWUwVC1vRFd0OVJSellTNnhnXzdrOU0yUWZBOWR30gFbQVVfeXFMT1pLTTVoSk5ua1dBMVlOd1UyVlRfd1lhaE1ZNFdOS2NQMmV4bkZJVlFwbWJXQ2RuWl9PNzdqTHVETDlTVFdXaGVGR1lVQjc3YjdaNUk3QW1fekZtdw?oc=5",
-   "source": "自由財經",
-   "time": "2026-11-06T05:30+08:00"
+   "title": "研報掘金｜浙商證券：維持興森科技“買入”評級，光模塊PCB放量推動業績高增 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zdTVSQWhGaXRYUU53VGFERGI4RWg2bVpMT0ZfbHZpMWI0RVdHWVBKZ29HMC1PQnBfeHN1cWtDOEl1aERnTDRpV1Z5SUE0Qmxickc0VFgwdHVhQUV2RDk5bEVGMnk5emd4SVE?oc=5",
+   "source": "TradingView",
+   "time": "2026-11-06T15:30+08:00"
+  },
+  {
+   "topic": "銅箔基板",
+   "lang": "zh",
+   "title": "單季EPS高達8.41元！「銅箔基板廠」Q3獲利狂增329% 高階訂單能見度直衝2029年 - FTNN 新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93enFjNDZxR2Noc0lmMmF6ZU1UdzRfMVRLTjFEYzhZUVozSnpxcjFfdWVhZUp2V0Itc1lVdTVWWHhjYm5IVkFva1Frbw?oc=5",
+   "source": "FTNN 新聞網",
+   "time": "2026-11-07T22:30+08:00"
   },
   {
    "topic": "銅箔基板",
@@ -348,26 +348,10 @@
   {
    "topic": "銅箔基板",
    "lang": "zh",
-   "title": "上市櫃公司10月營收陸續揭曉 法人預期這些族群將成亮點 - UDN",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSZ1A0R2dZT3ViR0FaM29jVHhwX243UmFZMk5aY0FWcDd5OGQtSjktbW1xNExMaXBCcUQ2S2lSUzY4cmVUc190ZjZYSjdXTDh6Rk5GX2ZB0gFWQVVfeXFMUFJnUDRHZ1lPdWJHQVozb2NUeHBfbjdSYVkyTlpjQVZwN3k4ZC1KOS1tbXE0TExpcEJxRDZLaVJTNjhyZVRzX3RmNlhKN1dMOHpGTkZfZkE?oc=5",
-   "source": "UDN",
-   "time": "2026-11-06T12:27+08:00"
-  },
-  {
-   "topic": "銅箔基板",
-   "lang": "zh",
    "title": "Low DK2價格是一般玻纖布12.5倍！ 富喬毛利率站上4成 明年EPS拚9.3元 - 經濟日報",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fWFZ6RDN4THRHZGZacGlCNzh0YnBxQ3JqZkpLY056OTJad0dSZUNoLWtOYkVsYkZXWTFwdll4TlJtZ21zaDN5aTBfdFBNQTZTTEhGZmh1NEJtQdIBX0FVX3lxTE9aLThWMEpmVlIzY2hGWmJLN3o0V1BRRWZEZ1B1bGxwWFNBX0dQTV8wYmM0VUlCQUh2REhjLTlQNVVSVW5VU3Z0VnZHQmFjRWtDd1ZOSDBJRUhWUE9uNldV?oc=5",
    "source": "經濟日報",
    "time": "2026-11-06T23:27+08:00"
-  },
-  {
-   "topic": "被動元件",
-   "lang": "zh",
-   "title": "不只國巨！這「被動元件廠」同迎漲價、轉單大行情 Q3賺近去年全年 - FTNN 新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lS2oxNjRjWHNCTVhzY2lPNGRIcEp5NkF5M20zWDJKTlBoU1ctRWM3aENtRWFVc3ZfeEVTd3ltcElwdDRPcWZaREJyRQ?oc=5",
-   "source": "FTNN 新聞網",
-   "time": "2026-11-05T23:45+08:00"
   },
   {
    "topic": "被動元件",
@@ -410,6 +394,14 @@
    "time": "2026-11-06T22:02+08:00"
   },
   {
+   "topic": "被動元件",
+   "lang": "zh",
+   "title": "成大迎95周年校慶科技領袖聚焦AI人才戰略| 科技 - 非凡新聞台",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JSmpBWmxUYlpPTTZJYzdvV3RnM2Z4SHdZLXU3cmdjRDFnY1VRU21SV0NXbXdrSlhNNkNYc0dmM0hnRG93MERGeldZN05HWG1BVlZKa1lodjRIUm8?oc=5",
+   "source": "非凡新聞台",
+   "time": "2026-11-06T17:58+08:00"
+  },
+  {
    "topic": "散熱與液冷",
    "lang": "zh",
    "title": "Helios旗下Faster首度取得資料中心熱管理訂單液壓快速接頭跨足AI液冷市場 - 鉅亨網",
@@ -450,12 +442,12 @@
    "time": "2026-11-06T22:12+08:00"
   },
   {
-   "topic": "散熱與液冷",
+   "topic": "光通訊",
    "lang": "zh",
-   "title": "【12:58 即時新聞】國碩(2406)盤中小漲，太陽能與AI散熱題材受關注 - CMoney投資網誌",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGk3TkdPVXNxcFJJLUJIMnNXdEtuVmZOeGhOU29PTGVJcGcxUTdvLUtfMW84QlM1cmYxS0w5S1lDaERZTWoxdjRLT3ktZDJlWERxNzA2VXlCWnBDYm1CREkwR2dxYm1GWkxxZE1SMmtXUUh2c2FHZmtzUENPckc0aWJ1SUhOSkExUkgzYU5n?oc=5",
-   "source": "CMoney投資網誌",
-   "time": "2026-11-06T12:58+08:00"
+   "title": "面板雙虎卡位光通訊 群創報捷 傳躋身輝達、Google 關鍵元件代工夥伴 - 經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sQVdlVGs4ZEM0S2RBN3E0OXNCWS1LUnM3T1o4NGM4UzZuaEM0ektrYlpISTR0emFEdng4Y1lMMkdQWDBEWnRWNno0bGxUU3E5UFdqWjJWT3I1Z9IBX0FVX3lxTE1Mc19ITndKeDVjczk1LUdfdzVtdjRyN1FoQnJOVlltbkJvdUdkWExoV0FIazNrQWQwSjlaV3d3eVJPUER6YTR1c3FoRjBsUDBCY1RKNG5rTDRRc0lRMXRn?oc=5",
+   "source": "經濟日報",
+   "time": "2026-11-06T16:00+08:00"
   },
   {
    "topic": "光通訊",
@@ -468,18 +460,18 @@
   {
    "topic": "光通訊",
    "lang": "zh",
-   "title": "MicroLED 光互連首度商業化？美新創 Palomino 獲雲端巨頭首張大單 - 鏈新聞 ABMedia",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTGwzQURNeFVWeWtMU1F0cnduMGYzN3lVbWVkMDd4eFh6aVVaMVdlNC05LXVxY0hIVFhXcTRqYWd4NUttUUNCT1N5Q1RKSzFjTlRocnV1ZjM3WGRmS28xTlVmZFRHVk1RdHBXbTBzX2xYLUJ1WEtsVFpVZndTTTBPYmpYN0JfYjNkXy1F?oc=5",
-   "source": "鏈新聞 ABMedia",
-   "time": "2026-11-06T13:44+08:00"
-  },
-  {
-   "topic": "光通訊",
-   "lang": "zh",
    "title": "AI 投資 2027 年再加速 伺服器出貨增 36% 供應瓶頸轉向 DRAM、MLCC 與 CPO - Business Insider Taiwan",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50SlN1WkhLSkZSUHItM0ZYa05mc2YxSXc1Y0N3aTZIX19Ka2RLZlVEQWtLMV9rOFdkcWxsU3RqdWN0WnRUQ0UxdXZXZVNPemstM2lpclVB?oc=5",
    "source": "Business Insider Taiwan",
    "time": "2026-11-06T11:47+08:00"
+  },
+  {
+   "topic": "光通訊",
+   "lang": "zh",
+   "title": "MicroLED 光互連首度商業化？美新創 Palomino 獲雲端巨頭首張大單 - 鏈新聞 ABMedia",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTGwzQURNeFVWeWtMU1F0cnduMGYzN3lVbWVkMDd4eFh6aVVaMVdlNC05LXVxY0hIVFhXcTRqYWd4NUttUUNCT1N5Q1RKSzFjTlRocnV1ZjM3WGRmS28xTlVmZFRHVk1RdHBXbTBzX2xYLUJ1WEtsVFpVZndTTTBPYmpYN0JfYjNkXy1F?oc=5",
+   "source": "鏈新聞 ABMedia",
+   "time": "2026-11-06T13:44+08:00"
   },
   {
    "topic": "光通訊",
@@ -498,36 +490,12 @@
    "time": "2026-11-06T09:27+08:00"
   },
   {
-   "topic": "光通訊",
-   "lang": "zh",
-   "title": "華星光(4979) 個股概覽 | 個股 - 股市 - CMoney",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWV3puWlp4TkFudTFnUDdsS3FKYlI5Rzl3S2x5UWh4dFVnQnBtTzl1SG9mSDhrN0dhVW95eVM4b1NOS1FpZ0FjcFhtQm80QkpFMWw0?oc=5",
-   "source": "CMoney",
-   "time": "2026-11-06T23:51+08:00"
-  },
-  {
    "topic": "期中選舉與 AI",
    "lang": "zh",
    "title": "德州變天 AI資料中心要踩煞車？童子賢：美國不會喊停 但點出「這難題」 - 工商時報",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6N1ItRGFGTUNXdzFqVXA4ck1JQzBtQ3VJeGZYZDJBRWNjQ1NJTGJqSUlCOG9zYTRhd3QxWFFIOU1TV3Q2Ty13M251c3FiYVI1NjFVUXpLc19kOWpVRWpZ?oc=5",
    "source": "工商時報",
    "time": "2026-11-07T07:18+08:00"
-  },
-  {
-   "topic": "期中選舉與 AI",
-   "lang": "zh",
-   "title": "美國期中選舉後AI「東升西降」趨勢加速- 生活新聞 - PChome Online 新聞",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVDI4bW8wcDQweXBMR0E4S3BFbGw4c3MxUk0tWGJLY0pzNk5EZklBMGNiQzdzWmlweHk4V3RySUMwZGVpODRYWW9jREVLNUlyX3NEUHN2YzByOFk0ckNTZ0NKWkc4RVJQQURPdFdLY2ptdXZ3blFTSU5haGZ3cEk5RVJXdXVsUVVm?oc=5",
-   "source": "PChome Online 新聞",
-   "time": "2026-11-07T17:15+08:00"
-  },
-  {
-   "topic": "期中選舉與 AI",
-   "lang": "zh",
-   "title": "整理包／AI資料中心為何惹人厭？美期中選舉後「限建」影響一次看| 編輯精選| 生活 | 世界新聞網 - 世界新聞網",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFMkRZT0IzSGVwMnhRMXY5YjNxOFBGeFBQZXA3dlNCeXEtMTdlUkN3N2FJVFVvbmxBUXZxUnJhTXA1ZXZwTmpnYktncTczNnRjRG5EeVZpZEtaREJ6WFd1bjdMNXpVMTQ?oc=5",
-   "source": "世界新聞網",
-   "time": "2026-11-07T15:06+08:00"
   },
   {
    "topic": "期中選舉與 AI",
@@ -540,10 +508,26 @@
   {
    "topic": "期中選舉與 AI",
    "lang": "zh",
+   "title": "整理包／AI資料中心為何惹人厭？美期中選舉後「限建」影響一次看| 編輯精選| 生活 | 世界新聞網 - 世界新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFMkRZT0IzSGVwMnhRMXY5YjNxOFBGeFBQZXA3dlNCeXEtMTdlUkN3N2FJVFVvbmxBUXZxUnJhTXA1ZXZwTmpnYktncTczNnRjRG5EeVZpZEtaREJ6WFd1bjdMNXpVMTQ?oc=5",
+   "source": "世界新聞網",
+   "time": "2026-11-07T15:06+08:00"
+  },
+  {
+   "topic": "期中選舉與 AI",
+   "lang": "zh",
    "title": "AI設備股遭錯殺？分析師：資料中心蓋在哪不重要 - 鉅亨網",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxT0pCZUNCSlhLc2pQRmZfYjdGMG5ES3ZVTEs1WFktekpWWnNOQTAxTGlxWnNVbWhPcFdFQjBkZll6eHNJSWEtWU5idllsaVE?oc=5",
    "source": "鉅亨網",
    "time": "2026-11-07T14:40+08:00"
+  },
+  {
+   "topic": "期中選舉與 AI",
+   "lang": "zh",
+   "title": "大同 AI 資料中心商機發酵 逾30家海內外客戶參訪、電力事業訂單續增 - 經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GQmhmdklqaGh4TEQybC1DTGtJUnNJampuUnppdTFPN1hyMUoxYlB1WTFCZ2RUa3J5VmdpanJYLURhOTVhS1c0U2h5TWVMVEV0REZGa2tuWlhxUdIBX0FVX3lxTE5pVWZFVGZtUkc0WUNQM01mdUR2NTdzMmgwdG1haGxxYm9iR21zT1RhY0YtaHlyTDRESUxfWWZWYXZXSi03RUdrblB4UWx2d1pid2RySlFBeHZZaWhaWGZB?oc=5",
+   "source": "經濟日報",
+   "time": "2026-11-07T21:48+08:00"
   },
   {
    "topic": "期中選舉與 AI",
@@ -596,10 +580,10 @@
   {
    "topic": "CSP 資本支出",
    "lang": "zh",
-   "title": "OpenAI Cuts Valuation to $1.25T | Google Loses $500B in 12 Hours | Cognition Eyes $80B Valuation｜20VC - BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIS3JmMzVsRUxteWk5TFM3YTdKUFUxY1cwZUJFVnQzLUdQUlozc09uSlQwcVFNZEdwdmVzR3NqZUZkanlsaGR1a0tjQXNMOWVhRXQyak5PT2Z6RHcyOTJjUk44MA?oc=5",
+   "title": "Anthropic 為何選在此時上市？——Jamin Ball，Altimeter｜Latent Space - BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16YWpFdGV3V3l4V0RuTEZJZENrTUt3aDhKSF85YUo1ZG1vN0VFX3B2dUNjc3BlU1FzUVRSVnVoRjVXMmhCOVk4TjhkSXREcm53Nk9SMGpfM0lkcGFvMjRMWFBldw?oc=5",
    "source": "BigGo 財經",
-   "time": "2026-11-06T01:29+08:00"
+   "time": "2026-11-06T13:23+08:00"
   },
   {
    "topic": "Neocloud 與信用",
@@ -612,18 +596,18 @@
   {
    "topic": "Neocloud 與信用",
    "lang": "zh",
-   "title": "晶片股遭遇2020年來最慘一日！30大龍頭28檔陷熊市 CoreWeave信用風險竄高 - 鉅亨網",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BSm54NDRkODJUZTREbXFvN0NJSm1zU0M3emxLeG8xMFRkTl9wSHl6V0NpVUJHTUp0MkViN3oyQU1YRE1mQ1hCUG1iSQ?oc=5",
-   "source": "鉅亨網",
-   "time": "2026-11-07T09:00+08:00"
-  },
-  {
-   "topic": "Neocloud 與信用",
-   "lang": "zh",
    "title": "AI債務危機擴散，CoreWeave債券暴跌、SpaceX與甲骨文信用警報齊響 - BigGo 財經",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PVU1kczNNTjBnQUJHVDN3MGw1Z055ME5fbFFFckUyVFdOT2c2TmU3NWgtMnhmaEhEZzQ2VV84LTEyZWhXQ3BRTy1iMFo4Qy13VURraUk1aHNsT2RXanJ1TG9FaWxjLTVzNnpLSHZ0QTMwZHdKbjlTNHF3?oc=5",
    "source": "BigGo 財經",
    "time": "2026-11-06T17:39+08:00"
+  },
+  {
+   "topic": "Neocloud 與信用",
+   "lang": "zh",
+   "title": "晶片股遭遇2020年來最慘一日！30大龍頭28檔陷熊市 CoreWeave信用風險竄高 - 鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BSm54NDRkODJUZTREbXFvN0NJSm1zU0M3emxLeG8xMFRkTl9wSHl6V0NpVUJHTUp0MkViN3oyQU1YRE1mQ1hCUG1iSQ?oc=5",
+   "source": "鉅亨網",
+   "time": "2026-11-07T09:00+08:00"
   },
   {
    "topic": "Neocloud 與信用",
@@ -668,6 +652,14 @@
   {
    "topic": "AI 信用利差",
    "lang": "zh",
+   "title": "利率高檔 市場關注 AI 相關融資及再融資風險 - 經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82RmpDNjdqVnZGaGdheU1XQm85LWM0SXBQMjJ1SXZJVmh2Q25qa2pud294UjVnS3J6aHk0SlhiRVFjUzdIZ3ZjU3NZZ1ZDeEN6OWZrbGc0UjU5Z9IBX0FVX3lxTE1QS3lzdHpwOVFVOWxjUmRGTGRGYUdpR2tSMFB0OG5ybDVfWGk4U0VHSnNrUldFZkFCOHZXYzNGYXJuQ1pORlRxbC1QVzB5d3lnTjVSV1FmN3Z2Z1dxQTY0?oc=5",
+   "source": "經濟日報",
+   "time": "2026-11-06T16:00+08:00"
+  },
+  {
+   "topic": "AI 信用利差",
+   "lang": "zh",
    "title": "美國期中選舉變天，AI股還能抱？蔡明翰曝：何時止跌「緊盯1指標 」 - 三立新聞",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ORUlOMl96a3pQbU5hWElGQXZ4UjZHMUJoa1NZNjFmMmliN0QtODl1OXJFOTlIYldUaEl2aVdPYVVfTUktUU1CYjU2QQ?oc=5",
    "source": "三立新聞",
@@ -680,14 +672,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tSm5RVGFjdnNNSHd1ckxoSkxNZDhKemV6VGUzekRueWNCeGlhU0xsS0JXVHM0R2lLRUVjNDFoby03Y2NrN2VLSS1aNXBVTy1GSW9veGVR?oc=5",
    "source": "Business Insider Taiwan",
    "time": "2026-11-06T09:55+08:00"
-  },
-  {
-   "topic": "AI 信用利差",
-   "lang": "zh",
-   "title": "長天期公司債 殖利率飆高 - 經濟日報",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSlUyZWJHR0tJR2xkTXREV0Z2SkNGbFhhTFg0Z3ZPX1pjeEtyNi1vbmJsSXhYci1TM0RLWHhjX3FzbW9PVGpmNnktMnJWNm1jQVNmQ0tQYUtOMXNCemhiVTRzNFg1RE9lNHZ0STlZTHU0R1VWMXZwdUwzQno3akFJc9IBX0FVX3lxTE5vSXM2QXU2ZHdfV2YxVzJuMUVxOXhZenk0RUpkZHc4VEdDbnZ6SjhObGF1OHNBTGdIOXVmT0pURVppSDNOcUlwMTl3Y1R6YUUwLWk0NDVMRGhIRVdyTUpn?oc=5",
-   "source": "經濟日報",
-   "time": "2026-11-06T00:47+08:00"
   },
   {
    "topic": "AI 信用利差",
@@ -708,18 +692,18 @@
   {
    "topic": "外資與匯率",
    "lang": "zh",
-   "title": "新台幣33元關卡失而復得 央行調節奏效單日強彈1.08角 - BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aXzVwOERFZEJHd0RWM0JKLXZubnk0bHl3bTJKWWJia1R6MlZRaEhpb0dRMzFkY1pUanJZbDdLck5uRERYck5aVjQyNmhTYzhWSE50UE96NGQ1UGdTaTFLUWNSLTVjejBwYWg1SF9vX1ZKYnpIdFZQQ1hB?oc=5",
-   "source": "BigGo 財經",
-   "time": "2026-11-07T12:35+08:00"
-  },
-  {
-   "topic": "外資與匯率",
-   "lang": "zh",
    "title": "【1106台股盤前】市場擔憂民主黨AI禁令，外資近五日四度倒貨千億！台幣貶破33元櫃買摜破年線，投信逆勢買超225億鎖定投本比【騰輝電子-KY】、【富喬】、【頎邦】｜豐雲學堂2026 年 11 月 - 永豐金證券",
    "url": "https://news.google.com/rss/articles/CBMingZBVV95cUxOVXRwSjU5Wk5nUkNodjJlVi1nelBiOXFVeTluYnZrbjRRZFcxTG5xN1NxSENwRWdvaTVCVjVqbGU2VlNmRlVyV3FTN2ZRMTBNak84aGk5X0dyQ0FsWXFMRjNNM2hoMG1wRTFwQTB2Z1lVcDctOGtoLUJiemlGeUl6WkdrSnZuX0pybi1qYTgzc3BoblJSOENnb1BETjVOQzFMb2hESGtTZUxwSm1HRFA4b3JYM0FzaWVfa2tvRWxmbmZCSEN4eGkza3EwU0hqa3g5ZFZ0MDdsSzFRV19KdG9pYldQNGtRc0JXOGcwOTcwVm9hQ2JnSElveUU2Z2JHRE44UHJPQ1FtTnhBdHExcldfNHdibGd1VzRiNEltZnhwR3NJdHBrUVRISWU5Y3E3eFh5SHRpQzkwQ2NZVWdtNVdjREZNTTZ5WndmTHpjeFVvemhEeEo2MzRqaXNMVUQ5QWxVcjV2ZzY2VHBrbE5qWDJueDRJMzRwdUhyVWtUanNRUWY5SWtpaXltZ1A0X0QybERzeEFiMWVQenBxRU5tUng1bFZNTEh0bWxqTUdiMlVHbldXalc0SUJ1ZUNTeGR3dldlUDN4eVBCX2Q1SDVpckxRN2YtMlF6dzEzSlpCWTEweWNBVjA2cVF3blJOMm0xUm9RNnU5WXFjNVJOeENBazI2VVZJX0JreDZvam5fSHNNYlY1TG9EeXh4Z3lKQ1QyLVIxVElrNTNVOWVrZkc1cUpITDRvNU9ERk5EZ1VIanhRWHYxd3MxenVWTmJtNkdQQndFTEZMMG9BaE1oS0k3a3E0RkJnYmJTTGc5TWxhM0YxT3Fjd3RUbW5TanVacWJ5TmstYTNyN0p2bEJPbThrV0x1UEN0SlFZMkg5VzF4WTVfZ1o0MGxSeDZKQ1NzcDQyNzhnNmpkcTBfdWZxVWZRdVl4cURjV0NCSGJPMlVHaVhpaEZHd3dSRll6NVFYVWd1d1hUYWNsMy1LQkdHdkxqUU5VUzdoVGNxSHFfc3ZfOGd4NURacElVdWVqSWpBOXhVRDhfN2xuSFE4ME40bGJIN2c?oc=5",
    "source": "永豐金證券",
    "time": "2026-11-06T08:12+08:00"
+  },
+  {
+   "topic": "外資與匯率",
+   "lang": "zh",
+   "title": "新台幣33元關卡失而復得 央行調節奏效單日強彈1.08角 - BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aXzVwOERFZEJHd0RWM0JKLXZubnk0bHl3bTJKWWJia1R6MlZRaEhpb0dRMzFkY1pUanJZbDdLck5uRERYck5aVjQyNmhTYzhWSE50UE96NGQ1UGdTaTFLUWNSLTVjejBwYWg1SF9vX1ZKYnpIdFZQQ1hB?oc=5",
+   "source": "BigGo 財經",
+   "time": "2026-11-07T12:35+08:00"
   },
   {
    "topic": "外資與匯率",
@@ -764,14 +748,6 @@
   {
    "topic": "美債殖利率",
    "lang": "zh",
-   "title": "美國10月非農就業暴增16.5萬，交易員押注聯準會12月升息 - BigGo 財經",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VNmtZMkhfcUdFdnhPTm9hOEYyckstZWpNX1Y2YmU2Zmgyc0VrTzBBUTNHU1NvYmlXWU1peXNsd3hEalVwamdETGpwUDEzUHNPRHN5aXpkSDVrZk9pNzJwMThUUG1YR1hyREw3cjNqRG5VNktoOEVEaTB3?oc=5",
-   "source": "BigGo 財經",
-   "time": "2026-11-06T23:05+08:00"
-  },
-  {
-   "topic": "美債殖利率",
-   "lang": "zh",
    "title": "美國10月就業呈現四強榮景 遠超預期 12月升息機率更高 | 國際焦點 | 國際 - 經濟日報",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mTUxIN0pVWTBFbzJSQ1JOWHFPSFhScThuMDJiNnY3QU1zU29zeWhrOEk2amNmUmlkcEJxa050Nm9iaV9SWndFdWFVdm90RTVUSzBGdFNzd0tJQQ?oc=5",
    "source": "經濟日報",
@@ -780,10 +756,10 @@
   {
    "topic": "美債殖利率",
    "lang": "zh",
-   "title": "搶美股反彈先別急！美銀Hartnett不改避險立場 三大條件到齊再進場 - 鉅亨網",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IT21GOGVpNlVwX0x2S01FS2E2dkYyV29NOWM0ZUpjU1NqM3dhSmJWQko2MVFtLXA3ZzNWQ3RPTFhldmxtWUgzczBocUpLUnc?oc=5",
-   "source": "鉅亨網",
-   "time": "2026-11-07T14:00+08:00"
+   "title": "美國10月非農就業暴增16.5萬，交易員押注聯準會12月升息 - BigGo 財經",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VNmtZMkhfcUdFdnhPTm9hOEYyckstZWpNX1Y2YmU2Zmgyc0VrTzBBUTNHU1NvYmlXWU1peXNsd3hEalVwamdETGpwUDEzUHNPRHN5aXpkSDVrZk9pNzJwMThUUG1YR1hyREw3cjNqRG5VNktoOEVEaTB3?oc=5",
+   "source": "BigGo 財經",
+   "time": "2026-11-06T23:05+08:00"
   },
   {
    "topic": "美債殖利率",
@@ -794,12 +770,12 @@
    "time": "2026-11-06T13:44+08:00"
   },
   {
-   "topic": "期中選舉與 AI",
-   "lang": "en",
-   "title": "AI data centers took a beating in the midterm elections. A reckoning may be ahead for tech giants - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3NGMHFJQlQwNk4yNzFPblZsOHRFS0FBcmc0b3JxbGRoSnUzUC00WGctejhmNllYa094VGFmMHJrSWYyaUhBRlFERkdKbktXSmRkcWhhc21JVUp5Z29kbFVtTE11YjZnc3ZkZU5jM3BvbmRqUVVyUDBveF9OTmJXd1poLVI1LVhlRUVfUjhzczh2b2t3cnZuTUc4UDExWXFmVWlQZ2R4MHVQaGllbnljdlR2UQ?oc=5",
-   "source": "AP News",
-   "time": "2026-11-07T03:16+08:00"
+   "topic": "美債殖利率",
+   "lang": "zh",
+   "title": "搶美股反彈先別急！美銀Hartnett不改避險立場 三大條件到齊再進場 - 鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IT21GOGVpNlVwX0x2S01FS2E2dkYyV29NOWM0ZUpjU1NqM3dhSmJWQko2MVFtLXA3ZzNWQ3RPTFhldmxtWUgzczBocUpLUnc?oc=5",
+   "source": "鉅亨網",
+   "time": "2026-11-07T14:00+08:00"
   },
   {
    "topic": "期中選舉與 AI",
@@ -808,6 +784,14 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkVFNKdFlSLTl6ZndHZTBvOFFta0JaelYzcldkc21kSVJiSHNOcDVBX19xTVY3clpiekZSWmpRbFdtaHdTbVo1d3lNNXJTa3FfQ2NiWHhJV3Vvb3hEekdfQnJDV2xQcU0wUFo4dnBiM050YnhVOVFfYXo4VW5PRWc?oc=5",
    "source": "CNBC",
    "time": "2026-11-07T21:00+08:00"
+  },
+  {
+   "topic": "期中選舉與 AI",
+   "lang": "en",
+   "title": "AI data centers took a beating in the midterm elections. A reckoning may be ahead for tech giants - AP News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3NGMHFJQlQwNk4yNzFPblZsOHRFS0FBcmc0b3JxbGRoSnUzUC00WGctejhmNllYa094VGFmMHJrSWYyaUhBRlFERkdKbktXSmRkcWhhc21JVUp5Z29kbFVtTE11YjZnc3ZkZU5jM3BvbmRqUVVyUDBveF9OTmJXd1poLVI1LVhlRUVfUjhzczh2b2t3cnZuTUc4UDExWXFmVWlQZ2R4MHVQaGllbnljdlR2UQ?oc=5",
+   "source": "AP News",
+   "time": "2026-11-07T03:16+08:00"
   },
   {
    "topic": "期中選舉與 AI",
@@ -836,10 +820,10 @@
   {
    "topic": "期中選舉與 AI",
    "lang": "en",
-   "title": "Data centers were not winners in the 2026 elections, CBS News exit polls find - CBS News",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TZWxXNEpzYmZVX0VhdEZSY0l3c0VaUlprbEE0OFMwLUlILWg5clBMWWstTTFtMWVhNTBpZS1GMUd0dTVWS1lWa3pvZXRyOXpxdHYtRGFKWm52alFVa0ZUMXJIV291RjVLS1F3cUJBNHhzZ1dmWXc?oc=5",
-   "source": "CBS News",
-   "time": "2026-11-07T03:17+08:00"
+   "title": "Did a data centre revolt affect the US midterm election results? - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kandoSW1feUh6QmltT08tT3JsTzVBWkxPcVJLWm5Lay1JX0VZUjhGN2tZSGg4RFRsR1k4cmo3TUFpbF9DSWF6dmNLX2drMzlwTVJnUmUyekR3OFk?oc=5",
+   "source": "BBC",
+   "time": "2026-11-06T14:01+08:00"
   },
   {
    "topic": "CSP 資本支出",
@@ -860,14 +844,6 @@
   {
    "topic": "CSP 資本支出",
    "lang": "en",
-   "title": "Dan Ives Sees Cash Flow Rebound In MSFT, META, GOOGL, AMZN: Says AI Bubble Fears Thrown Out The Window - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFlia2lnbVJ2YXJLWjVvVTZyVklqZ3liTjlBUXBvNFRuZHNkTmtWZGIxM0VYRVotUVlaSV9mdDV1aUh6RHJXUzJ0eWR1VFY3RThLUC01ajdWSHBaVWZYY1FmaE1ock8yOWFLbWRtQWtvSzlUMDF1eUVoa2dlUVlxd2hScGhma1dwNEd2bk9Zbmg?oc=5",
-   "source": "Yahoo Finance",
-   "time": "2026-11-05T22:49+08:00"
-  },
-  {
-   "topic": "CSP 資本支出",
-   "lang": "en",
    "title": "Dan Ives Forecasts 25% Drop In Capital Raises for MSFT, META, GOOGL, AMZN as 2027 CapEx Peak Sets Up ‘Mas - Benzinga",
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOX1RMTE1HMnNUV2w3Tm1Rb21TcXJzbzFVcEwtTlJQMVhzVEpOdVhOUE1fd3N2NFlfSzlrLWY3TTlNQmlaMVBMUjh1MTI4bE5aS0E3cG5FbjFXbFctd2hwX1lKUFNTOTlhNnh6UnZpN1VfYTlweWxKSlFDZTZ1VGF4M1ZlSzR1MHRHOERtMFpkQ1lta0VfRzJHdzR5WktwQU9lNVFUR3JJREE1cjN5RjJCemtfZlBFMm5DWHVsVlpkM0VWdXRIQ1pXdlJqU2lXZUpPX3V3NUQxUVVXNGVpVTZ0VXVjblNWYU1IYS1uek50NmdPVEdfdFlYTWF3S3l2TXMwQ1BkcmNjOHY4S2w3UHBBN29R?oc=5",
    "source": "Benzinga",
@@ -876,18 +852,26 @@
   {
    "topic": "CSP 資本支出",
    "lang": "en",
-   "title": "Wall Street's tech selloff continues after the midterms' Blue wave - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGJWeG50M09tNUdvUzgxTkFOekpfVTJMX3JqaXoyNGROUDhkYWRhTEVGV1R4N2Robmk1REtZMzZoNDYyU2F2aUhGNmJGd3FYbmFkVU9IOTM4TnYzVlMxNlA0UUxIZjBWQlZsOExtekxNWHE4MXVzS3lzRVlTNGN1RVd1bFZ0QzMwdm1fRnRQWXEyRmh3RjJ0NGl6aks5RlhvNzZReE1TSVFJOTJfNm5fd0ZoTjZIWkJVQlZzME1SYlpWOHdWaW5v?oc=5",
+   "title": "Wall Street's tech selloff intensifies as Nasdaq drops more than 5% - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUzd0V1A0aV8tTkRBSFpELUpqSmM3WVpRLXhuLWJXX1VLTDRmbEtDaGx3X093N1pGTEt1NlZyeklaM09JemNNamVfNlkzaDhNRVJ5QkdJYmlfZUdpMGhXOHlzSFNLQmVDSXJUb1c4LWNiSUR6WUhidllJX25wMDVBZTdDQXRJRmxaWngtalV4WmpkRGh4QVdldzM3MWttQVpCNm9hbzdpTGxGMVcyNFFFa0NfVDBiclA3Q0d4d1dSc2dSZ1VjQXZOSw?oc=5",
    "source": "TradingView",
-   "time": "2026-11-05T23:15+08:00"
+   "time": "2026-11-05T23:56+08:00"
   },
   {
    "topic": "CSP 資本支出",
    "lang": "en",
-   "title": "How Worried Should Investors Be About Micron Right Now? - 24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0s0aElaWUlwdVBrWlVYM2l5RVlnTFB4UVlzTi1TNm40S0dkLWhUc1JpSnlKR3ptaG9SU2lscUdEb3B3d2wyYWdzOGM3VU4zZjJ1QXU2SGhQdDdITXNwbk84RVplME5ncl8xQTdaUlNDaFdSaUNrYUlyYzNhOXlKdnU2ZVFxdGFaNmVJLXI2YWNJZVpQZGFHUjVnMElWaEE?oc=5",
-   "source": "24/7 Wall St.",
-   "time": "2026-11-05T21:45+08:00"
+   "title": "Goldman Says Tech Giants May Pull AI Capex Forward Into 2027 - FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHgyNzJsUWxKZkhNVGljYTZSTnR6ZWgwZHdvQ0ppVGFtel9TWmU1bko1enNNdmdpbkR1VGJDZV9XSktMOTJjeVlBeVF2bkkyUHk4enYySVlsQzdVZVh2Y25sM3MzclAwRmVFQ2RzdG9FemFpc1FWNmViZjJyUEw4QmhSS0k3QmswMERVaUZGZVBGQQ?oc=5",
+   "source": "FourWeekMBA",
+   "time": "2026-11-06T02:38+08:00"
+  },
+  {
+   "topic": "CSP 資本支出",
+   "lang": "en",
+   "title": "How the AI Capex Boom Is Flattering US Growth and Commodity Demand - Discovery Alert",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeW50cF9yWWhCMEJfc1kwdjhQQVl5TDc2d2E0dzFSME5IaFRlV0ZJQmMtNVBWcy1GU09KVG5ka0FsWXRuMU5jdTZQMklxS29VYVIxam5HNVBoa2gxSFNXLXJSb1Y0MWJ0TE1yS00tYTRYd0I3RUVoMU1paXRaU1Rid2NsSTBkeF9Ja0F4T2tn?oc=5",
+   "source": "Discovery Alert",
+   "time": "2026-11-07T03:41+08:00"
   },
   {
    "topic": "Neocloud 與信用",
@@ -901,7 +885,7 @@
    "topic": "Neocloud 與信用",
    "lang": "en",
    "title": "The AI ‘credit card’ is getting costlier as CoreWeave bond yield tops 16% - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmJ2R19jOTVNbkRoM3U5RWlNUXVuZzdFaWFwR1FEUFBsaTlxZmF4dkdFYjZ1aV9UNzJ3WE54MTFlNnpiR0pXbUZ6ZnYtVG1UdmVSUVNEd1dpbU9zVHdqVlBtOWdZN0pTUjhXdEpya1ZyY2FvTkd6VWZlczhEWVM4R2VONkRGWTdfNmVzV0otYTNIMUVCRXdxemk4QmNjVjjSAaQBQVVfeXFMTjR1MnllbFk3RW1NZ0N4b3ZZR09VV0lrTmpuOTdKclVwMlpsbThLXzRPQy1EUHdBX1NZclJrQ25IWmI5V2RUbDg3SHozeUJmbUZXSXdSWnVlbTZZeGNmemNnY3BsZWJ5c1U0bE00MTJ1U292Qnp1Z1M5S1RjUEpWNDFEZnpNMzN2RG9EMXVOeGRYNk0wa0JmVl9Od2dxUjhkcmF0ZGE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmJ2R19jOTVNbkRoM3U5RWlNUXVuZzdFaWFwR1FEUFBsaTlxZmF4dkdFYjZ1aV9UNzJ3WE54MTFlNnpiR0pXbUZ6ZnYtVG1UdmVSUVNEd1dpbU9zVHdqVlBtOWdZN0pTUjhXdEpya1ZyY2FvTkd6VWZlczhEWVM4R2VONkRGWTdfNmVzV0otYTNIMUVCRXdxemk4QmNjVjg?oc=5",
    "source": "CNBC",
    "time": "2026-11-07T01:02+08:00"
   },
@@ -916,14 +900,6 @@
   {
    "topic": "Neocloud 與信用",
    "lang": "en",
-   "title": "Microsoft Tightens \"Neocloud\" Partnerships: Pulls Funding From Some Projects as AI Compute Expansion Hits Delivery and Regulatory Headwinds - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LeTZDZ2pZc19hemxWS3JhTF9JaVpWMFhaczVFUktmUlZfVnFuM3lfSG1KTXZSTDVLaDAxNzNCckw4eVR3Z21lUlBpNEtqR3RCdmtHS1VlcVNRakphZHZRTjlIeWNVTFhITjgxUUowRXpkUXBVS0E?oc=5",
-   "source": "BigGo Finance",
-   "time": "2026-11-06T11:55+08:00"
-  },
-  {
-   "topic": "Neocloud 與信用",
-   "lang": "en",
    "title": "AI Debt Crisis Spreads: CoreWeave Bonds Plunge, Credit Alarms Sound for SpaceX and Oracle - BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zOHR1VUNqN1FrOU5hel9xR0tkTkNTRFNzMDdTa3ZjZjVlOEZQSnloWWRaUUhrVU9tRG5TTUViSm5SOEVRNXJGY0VoS1c1UjlwcUNvY3BLTzlVUkN1c0VrTWFjSzZuX2cyUWc1Zk1LVkxrOV9IRnc?oc=5",
    "source": "BigGo Finance",
@@ -932,10 +908,18 @@
   {
    "topic": "Neocloud 與信用",
    "lang": "en",
-   "title": "How These Growth Stories Became Cautionary Debt Tales: CoreWeave Vs. Nebius - 24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGt0UURKSGdjX0RobmFTSGNPb1hORWZIUFk3SGpOeXJwdHM0bHdiX25XQ0J2NkRKQUJwekk0TXJGMnpsWEwyVGFCZmx5d0RKX2lQMF9VX1dadl9lZEJSVHVCZGU3dEZ6aFRvWjFIcHBEYUd5UWlzRGlpWmhqblFMLWM4dmFpQmJ4OU4tT2NjLVVVUDhQZG1YOE9TWVhHc3ptSE1SNThBc041akNvaWpkTUNfaUtFUVNp?oc=5",
+   "title": "Microsoft Tightens \"Neocloud\" Partnerships: Pulls Funding From Some Projects as AI Compute Expansion Hits Delivery and Regulatory Headwinds - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LeTZDZ2pZc19hemxWS3JhTF9JaVpWMFhaczVFUktmUlZfVnFuM3lfSG1KTXZSTDVLaDAxNzNCckw4eVR3Z21lUlBpNEtqR3RCdmtHS1VlcVNRakphZHZRTjlIeWNVTFhITjgxUUowRXpkUXBVS0E?oc=5",
+   "source": "BigGo Finance",
+   "time": "2026-11-06T11:55+08:00"
+  },
+  {
+   "topic": "Neocloud 與信用",
+   "lang": "en",
+   "title": "CoreWeave’s Bonds Now Yield More Than 16%, Days Before Earnings - 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZDNEdE9ReG1Sc3JDMEFabDN3dFVVdUxURUNRYWRjM05fUXhBWXBOLVJZMUxGVFE4SzN3aTBMVlNhM2pSUUxZOWotS1BJQnZmSG1kOWV5SmlwZ25nRjktTXVfN2JoR0xuYjR4MDJkMks5VkVFbVplUjhCNW0tbV9XUkFqMUF6OEtwWlVqaThZNEtVYkhuQkNTdkpzX1RVdXlnSEpZdzRMYw?oc=5",
    "source": "24/7 Wall St.",
-   "time": "2026-11-05T21:45+08:00"
+   "time": "2026-11-07T23:37+08:00"
   },
   {
    "topic": "AI 信用利差",
@@ -972,10 +956,10 @@
   {
    "topic": "AI 信用利差",
    "lang": "en",
-   "title": "Funding the Next Dollar: AI and the Marginal Supply of Capital - ETF Trends",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXdXb1FHY2lNUXA2UUhyOEZjMzdfWk5ja0JXYVdEVFVNZGlFTzdJMFNMVmFDeE5uUFJPT1JpT3N3UHg4azZMVkxnQzdiRmxuR3lKUnpHdkU1eG5nTjR2TzZPRVlGdFBKbkJPdUFIY2FkVFdIcXgwVUVXaDZaWWp5ekNkc2tGQmRHOHBEdHZ6anVGcHFXWkZXY05qbDJobzRwRkFPNGZUQlZwYzFkWFhyYmpkaWF6QQ?oc=5",
-   "source": "ETF Trends",
-   "time": "2026-11-05T22:15+08:00"
+   "title": "Funding the Next Dollar: AI and the Marginal Supply of Capital - ETF Database",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41ZTk4TExnR2RMZ0RvWVV6UFZwVHlpQWJsTV9ZV0sxX1pGSjFTV2ducHM3QTkwdngtV2k2SWtwVmdYSmRyZG8wQW9mZ1F3bzBLMjdNckJ1MTB2aFJaYUNMaFZwU3lzVFlXRURrWkM4MGdmZWxGOFgw?oc=5",
+   "source": "ETF Database",
+   "time": "2026-11-06T05:40+08:00"
   },
   {
    "topic": "AI 信用利差",
@@ -1015,15 +999,7 @@
    "title": "Treasury Yields Snapshot: November 6, 2026 - Advisor Perspectives",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3o1Wmc4MEtDNnFhMWhTWndCUEd3Y2RFUDJpTklfVlpVVmNkN0ZrQkwtVkhzSjJwVTVqWmliX29EWlI0Ynh0NEJDQXRKWFpETmlWRnFHY3VtdkxwSnhYd2hUZnMzQi1fNVdtQ2lJSjFRQnM5cms0SmNwLTNHNGFDY0QzanVIa042dE1RVFJKc1JIM3Rtcl9NTW1zYlpDRlRsQlQxUQ?oc=5",
    "source": "Advisor Perspectives",
-   "time": "2026-11-07T08:10+08:00"
-  },
-  {
-   "topic": "美債殖利率",
-   "lang": "en",
-   "title": "U.S. Treasury Bond Futures - CME Group",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVk3SzdFVUVBS3BHdU1zcTFNVEZDaHgydmhNaUlLeE0waGR4bWhHbk5TZWtPaHdxMEpRQWZ1aVVnb1ZNbkQ0UzVEYTVGZGREYmVIblVDOGdPc1hWTm96MlphbDBHcHNCbnVIQjROOEdFQU9XTnZKdHFCQXI0Nl95SktubnVJd3lYYndYQQ?oc=5",
-   "source": "CME Group",
-   "time": "2026-11-05T22:53+08:00"
+   "time": "2026-11-07T07:06+08:00"
   },
   {
    "topic": "美債殖利率",
@@ -1032,6 +1008,14 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBib0phZGJWOU1icDA4bFJLNERQRVdockNNOFI0RlBQcUlJYkR0QjhjSUdDcGhRcjRrQnJvZXpuWFpjTjhrUzh0b1lfeUZkdUlpX3NsYUZ0YzVJUjF3NV93ZEx2bThUdE9pSk11TjNSU1ZSTlFVM2NlcVVTZHBoV3c?oc=5",
    "source": "Robin J Brooks | Substack",
    "time": "2026-11-07T18:01+08:00"
+  },
+  {
+   "topic": "美債殖利率",
+   "lang": "en",
+   "title": "Is the US exorbitant privilege eroding? - Brookings",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpYzRyV2l0cERMX1FGUzNlel96WUVKSHRnWDN1cnM3dU9zM2pCMDU3OXNaZlJlSmlkNEU3UUQxNU5MUUpYaFhsVHBrZGNnVHZ1RWkyMWtNRHNYTE9GdnQ0MTgwakVPUEJkcE5RamE0M1JvNnhPeHlDMUx2QUphWHc?oc=5",
+   "source": "Brookings",
+   "time": "2026-11-05T23:54+08:00"
   },
   {
    "topic": "聯準會",
@@ -1052,14 +1036,6 @@
   {
    "topic": "聯準會",
    "lang": "en",
-   "title": "Strong jobs report keeps Fed focus squarely on inflation - American Banker",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMWJOUEdhWU1NWlpQZFpoUmtwN2F6QkF2X25zWEM0M2tnTUJKRnFJeExRTDVsZHF1RFM1OTFNVk1pNWt0R3hfU19NZDU1RlJObVQ5eF9uOU55eml1RnRHOFRIU1hCaTd6V3Rnbm9IN0JiaGpYVkFUbnRnX0pUQWhBREJackN4MzBuRjJSY0QxSEZvSDBRNjRz?oc=5",
-   "source": "American Banker",
-   "time": "2026-11-06T22:56+08:00"
-  },
-  {
-   "topic": "聯準會",
-   "lang": "en",
    "title": "Fed Rate Expectations Can Shift Market Rates Before Decisions - www.tokenpost.com",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBYlZvTTlmWWI5OFprUmlJVWZUelZzZC1XTE5HS2thbG5RdUxhdHBOcEozdmV0RWI2MlJGeTZmanRFN2hIUU9uY1VHRjV0a1NodUJGZEp1N2pPUQ?oc=5",
    "source": "www.tokenpost.com",
@@ -1068,10 +1044,10 @@
   {
    "topic": "聯準會",
    "lang": "en",
-   "title": "US October CPI Expected Up 0.3% Month-on-Month; A Week That Will Shape the Fed's Rate Decision - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QQ2VTV0RZVHAtY3lCOXgwRDVfSm9taXpWNER5bGkxT0owSG1CZTlCdWUyajRIWmFoU21EM0dyZ2M4TnZ1cGF3V0tyVkFEZmhNVFZ1RGRxTktPc09uNjltUUNqeXdTRUhzaFBfdm56N3JTODZkMFE?oc=5",
-   "source": "BigGo Finance",
-   "time": "2026-11-07T14:35+08:00"
+   "title": "Strong jobs report keeps Fed focus squarely on inflation - American Banker",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMWJOUEdhWU1NWlpQZFpoUmtwN2F6QkF2X25zWEM0M2tnTUJKRnFJeExRTDVsZHF1RFM1OTFNVk1pNWt0R3hfU19NZDU1RlJObVQ5eF9uOU55eml1RnRHOFRIU1hCaTd6V3Rnbm9IN0JiaGpYVkFUbnRnX0pUQWhBREJackN4MzBuRjJSY0QxSEZvSDBRNjRz?oc=5",
+   "source": "American Banker",
+   "time": "2026-11-06T22:56+08:00"
   },
   {
    "topic": "聯準會",
@@ -1080,6 +1056,14 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdW1KZjZvVFotYndxMEJWZEkzMWlBQmJqc3BkclBjVG1tZ1pMRGNuLXhuOW1xUncxa2E0QS1VYU9MQ1NHZTdXa2ZGY2FubzM5dW9rQjNac2lwUlY0OE9wcEs3SXlpRU5sZnR6RFFqNDNZNTRuOHZKY1BfSlFXaGRXdXVvbzZkT3ZZanNCVVVMeFRhSTdXVkwzVGwzZw?oc=5",
    "source": "Yahoo Finance",
    "time": "2026-11-06T17:35+08:00"
+  },
+  {
+   "topic": "聯準會",
+   "lang": "en",
+   "title": "US October CPI Expected Up 0.3% Month-on-Month; A Week That Will Shape the Fed's Rate Decision - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QQ2VTV0RZVHAtY3lCOXgwRDVfSm9taXpWNER5bGkxT0owSG1CZTlCdWUyajRIWmFoU21EM0dyZ2M4TnZ1cGF3V0tyVkFEZmhNVFZ1RGRxTktPc09uNjltUUNqeXdTRUhzaFBfdm56N3JTODZkMFE?oc=5",
+   "source": "BigGo Finance",
+   "time": "2026-11-07T14:35+08:00"
   }
  ]
 }
