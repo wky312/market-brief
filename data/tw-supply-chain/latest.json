@@ -24,7 +24,7 @@
     "gross_margin_pct": 24.48,
     "op_margin_pct": 14.99,
     "eps": 17.85,
-    "published": "1151110"
+    "published": "1151111"
    }
   },
   "8046": {
@@ -49,7 +49,7 @@
     "gross_margin_pct": 24.15,
     "op_margin_pct": 20.85,
     "eps": 10.63,
-    "published": "1151110"
+    "published": "1151111"
    }
   },
   "3189": {
@@ -74,7 +74,7 @@
     "gross_margin_pct": 27.65,
     "op_margin_pct": 15.17,
     "eps": 8.38,
-    "published": "1151110"
+    "published": "1151111"
    }
   },
   "2383": {
@@ -99,7 +99,7 @@
     "gross_margin_pct": 34.47,
     "op_margin_pct": 27.3,
     "eps": 82.92,
-    "published": "1151110"
+    "published": "1151111"
    }
   },
   "6274": {
@@ -149,7 +149,7 @@
     "gross_margin_pct": 24.65,
     "op_margin_pct": 18.21,
     "eps": 12.8,
-    "published": "1151110"
+    "published": "1151111"
    }
   },
   "2327": {
@@ -210,6 +210,16 @@
     "ytd_yoy_pct": 71.17,
     "note": "因客戶需求增加,使營收成長",
     "published": "1151017"
+   },
+   "income_ytd": {
+    "year": 2026,
+    "season": 3,
+    "months_covered": 9,
+    "revenue_bn": 1572.48,
+    "gross_margin_pct": 32.18,
+    "op_margin_pct": 26.93,
+    "eps": 73.86,
+    "published": "1151111"
    }
   },
   "3324": {
