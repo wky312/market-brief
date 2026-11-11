@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-12T01:23+08:00",
+ "generated_at": "2026-11-12T06:15+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3682,23 +3682,16 @@
   "CRWV": {
    "name": "CoreWeave",
    "date": "2026-11-11",
-   "close": 60.7599983215332,
-   "mtd_pct": 21.15652337553613,
+   "close": 60.77000045776367,
+   "mtd_pct": 21.176467814072808,
    "url": "https://finance.yahoo.com/quote/CRWV"
   },
   "NBIS": {
    "name": "Nebius",
    "date": "2026-11-11",
-   "close": 158.60000610351562,
-   "mtd_pct": 12.172011307843022,
+   "close": 154.69000244140625,
+   "mtd_pct": 9.406608041000908,
    "url": "https://finance.yahoo.com/quote/NBIS"
-  },
-  "IREN": {
-   "name": "IREN",
-   "date": "2026-11-11",
-   "close": 21.164100646972656,
-   "mtd_pct": -3.8869200408633398,
-   "url": "https://finance.yahoo.com/quote/IREN"
   }
  },
  "csp": {
