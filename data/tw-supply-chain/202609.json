@@ -107,14 +107,14 @@
    "theme": "銅箔基板",
    "market": "上櫃",
    "revenue": {
-    "ym": "202609",
-    "month_bn": 61.26,
-    "mom_pct": 3.57,
-    "yoy_pct": 114.8,
-    "ytd_bn": 423.04,
-    "ytd_yoy_pct": 99.4,
+    "ym": "202610",
+    "month_bn": 64.78,
+    "mom_pct": 5.76,
+    "yoy_pct": 127.0,
+    "ytd_bn": 487.82,
+    "ytd_yoy_pct": 102.67,
     "note": "產品組合優化",
-    "published": "1151017"
+    "published": "1151111"
    },
    "income_ytd": {
     "year": 2026,
@@ -125,7 +125,8 @@
     "op_margin_pct": 25.42,
     "eps": 25.41,
     "published": "1151110"
-   }
+   },
+   "recent_vs_ytd_avg_pct": 37.8
   },
   "6213": {
    "name": "聯茂",
@@ -187,14 +188,14 @@
    "theme": "被動元件",
    "market": "上櫃",
    "revenue": {
-    "ym": "202609",
-    "month_bn": 5.27,
-    "mom_pct": -4.54,
-    "yoy_pct": 54.76,
-    "ytd_bn": 40.15,
-    "ytd_yoy_pct": 29.28,
+    "ym": "202610",
+    "month_bn": 5.38,
+    "mom_pct": 2.24,
+    "yoy_pct": 71.48,
+    "ytd_bn": 45.54,
+    "ytd_yoy_pct": 33.15,
     "note": "主要是AI應用需求增加，致營收成長。",
-    "published": "1151017"
+    "published": "1151111"
    }
   },
   "3017": {
@@ -227,14 +228,14 @@
    "theme": "散熱",
    "market": "上櫃",
    "revenue": {
-    "ym": "202609",
-    "month_bn": 28.84,
-    "mom_pct": -8.19,
-    "yoy_pct": 23.23,
-    "ytd_bn": 270.4,
-    "ytd_yoy_pct": 72.39,
-    "note": "AI伺服器液冷散熱系統市佔率持續攀升",
-    "published": "1151017"
+    "ym": "202610",
+    "month_bn": 33.72,
+    "mom_pct": 16.92,
+    "yoy_pct": 44.75,
+    "ytd_bn": 304.12,
+    "ytd_yoy_pct": 68.82,
+    "note": "成長動能來自 AI 伺服器液冷散熱系統市佔率持續攀升。",
+    "published": "1151111"
    }
   },
   "3653": {
