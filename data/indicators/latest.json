@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-12T06:15+08:00",
+ "generated_at": "2026-11-12T15:30+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3468,13 +3468,13 @@
  },
  "taiex": {
   "label": "加權指數",
-  "date": "2026-11-11",
-  "value": 44257.15,
+  "date": "2026-11-12",
+  "value": 43091.87,
   "high": {
    "date": "2026-10-06",
    "value": 49822.55
   },
-  "drawdown_pct": -11.170443905420335,
+  "drawdown_pct": -13.509304521747678,
   "history": [
    [
     "2026-09-01",
@@ -3663,19 +3663,23 @@
    [
     "2026-11-11",
     44257.15
+   ],
+   [
+    "2026-11-12",
+    43091.87
    ]
   ],
   "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
  },
  "flows": {
-  "date": "2026-11-11",
-  "foreign_day": -7.66443336,
-  "trust_day": 185.85463465,
-  "foreign_month": -6493.15735815,
-  "trust_month": 2155.46765666,
-  "month_days": 8,
-  "trust_streak": 22,
-  "foreign_last3": -1249.39505153,
+  "date": "2026-11-12",
+  "foreign_day": -6.84503883,
+  "trust_day": 123.85430303,
+  "foreign_month": -6500.0023969799995,
+  "trust_month": 2279.32195969,
+  "month_days": 9,
+  "trust_streak": 23,
+  "foreign_last3": -355.67637125,
   "url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html"
  },
  "neocloud": {
@@ -3692,6 +3696,13 @@
    "close": 154.69000244140625,
    "mtd_pct": 9.406608041000908,
    "url": "https://finance.yahoo.com/quote/NBIS"
+  },
+  "IREN": {
+   "name": "IREN",
+   "date": "2026-11-11",
+   "close": 20.84000015258789,
+   "mtd_pct": -5.3587660338115235,
+   "url": "https://finance.yahoo.com/quote/IREN"
   }
  },
  "csp": {
@@ -3969,8 +3980,8 @@
   {
    "name": "外資動向／新台幣",
    "status": "warn",
-   "value": "外資單日 -8 億、近 3 日 -1249 億；匯率 5 日 +0.26",
-   "date": "2026-11-11",
+   "value": "外資單日 -7 億、近 3 日 -356 億；匯率 5 日 +0.26",
+   "date": "2026-11-12",
    "rule": "轉佳：匯率止貶且外資轉買；警訊：外資賣超且新台幣貶值"
   },
   {
