@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-13T06:14+08:00",
+ "generated_at": "2026-11-13T15:04+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3668,14 +3668,14 @@
   "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
  },
  "flows": {
-  "date": "2026-11-12",
-  "foreign_day": -6.84503883,
-  "trust_day": 123.85430303,
-  "foreign_month": -6500.0023969799995,
-  "trust_month": 2279.32195969,
-  "month_days": 9,
-  "trust_streak": 23,
-  "foreign_last3": -355.67637125,
+  "date": "2026-11-13",
+  "foreign_day": 288.36686051,
+  "trust_day": 82.36755951,
+  "foreign_month": -6211.63553647,
+  "trust_month": 2361.6895192,
+  "month_days": 10,
+  "trust_streak": 24,
+  "foreign_last3": 273.85738832,
   "url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html"
  },
  "neocloud": {
@@ -3692,13 +3692,6 @@
    "close": 128.63999938964844,
    "mtd_pct": -9.01761090249602,
    "url": "https://finance.yahoo.com/quote/NBIS"
-  },
-  "IREN": {
-   "name": "IREN",
-   "date": "2026-11-12",
-   "close": 19.479999542236328,
-   "mtd_pct": -11.534972128630482,
-   "url": "https://finance.yahoo.com/quote/IREN"
   }
  },
  "csp": {
@@ -3975,9 +3968,9 @@
   },
   {
    "name": "外資動向／新台幣",
-   "status": "warn",
-   "value": "外資單日 -7 億、近 3 日 -356 億；匯率 5 日 +0.26",
-   "date": "2026-11-12",
+   "status": "neutral",
+   "value": "外資單日 +288 億、近 3 日 +274 億；匯率 5 日 +0.26",
+   "date": "2026-11-13",
    "rule": "轉佳：匯率止貶且外資轉買；警訊：外資賣超且新台幣貶值"
   },
   {
