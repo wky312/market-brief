@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-13T15:04+08:00",
+ "generated_at": "2026-11-13T22:48+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3464,13 +3464,13 @@
  },
  "taiex": {
   "label": "加權指數",
-  "date": "2026-11-12",
-  "value": 43091.87,
+  "date": "2026-11-13",
+  "value": 43675.12,
   "high": {
    "date": "2026-10-06",
    "value": 49822.55
   },
-  "drawdown_pct": -13.509304521747678,
+  "drawdown_pct": -12.33864986838289,
   "history": [
    [
     "2026-09-01",
@@ -3663,6 +3663,10 @@
    [
     "2026-11-12",
     43091.87
+   ],
+   [
+    "2026-11-13",
+    43675.12
    ]
   ],
   "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
@@ -3681,17 +3685,24 @@
  "neocloud": {
   "CRWV": {
    "name": "CoreWeave",
-   "date": "2026-11-12",
-   "close": 56.599998474121094,
-   "mtd_pct": 12.861409276156843,
+   "date": "2026-11-13",
+   "close": 53.674400329589844,
+   "mtd_pct": 7.027714250202455,
    "url": "https://finance.yahoo.com/quote/CRWV"
   },
   "NBIS": {
    "name": "Nebius",
-   "date": "2026-11-12",
-   "close": 128.63999938964844,
-   "mtd_pct": -9.01761090249602,
+   "date": "2026-11-13",
+   "close": 116.61000061035156,
+   "mtd_pct": -17.525991149492214,
    "url": "https://finance.yahoo.com/quote/NBIS"
+  },
+  "IREN": {
+   "name": "IREN",
+   "date": "2026-11-13",
+   "close": 18.280000686645508,
+   "mtd_pct": -16.984558098860248,
+   "url": "https://finance.yahoo.com/quote/IREN"
   }
  },
  "csp": {
