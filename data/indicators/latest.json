@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-16T15:03+08:00",
+ "generated_at": "2026-11-17T00:30+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -1591,17 +1591,9 @@
   "BAMLH0A0HYM2": {
    "label": "美國高收益債利差（全體 OAS，AI 專屬指數的代理）",
    "unit": "%",
-   "date": "2026-11-12",
-   "value": 3.2,
+   "date": "2026-11-13",
+   "value": 3.23,
    "history": [
-    [
-     "2026-05-15",
-     2.8
-    ],
-    [
-     "2026-05-18",
-     2.83
-    ],
     [
      "2026-05-19",
      2.86
@@ -2107,12 +2099,20 @@
      3.34
     ],
     [
+     "2026-11-10",
+     3.3
+    ],
+    [
      "2026-11-11",
      3.3
     ],
     [
      "2026-11-12",
      3.2
+    ],
+    [
+     "2026-11-13",
+     3.23
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
@@ -3680,36 +3680,36 @@
   "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
  },
  "flows": {
-  "date": "2026-11-13",
-  "foreign_day": 288.36686051,
-  "trust_day": 82.36755951,
-  "foreign_month": -6211.63553647,
-  "trust_month": 2361.6895192,
-  "month_days": 10,
-  "trust_streak": 24,
-  "foreign_last3": 273.85738832,
+  "date": "2026-11-16",
+  "foreign_day": -701.89212163,
+  "trust_day": -183.01702536,
+  "foreign_month": -6913.5276581,
+  "trust_month": 2178.67249384,
+  "month_days": 11,
+  "trust_streak": 0,
+  "foreign_last3": -420.37029995000006,
   "url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html"
  },
  "neocloud": {
   "CRWV": {
    "name": "CoreWeave",
-   "date": "2026-11-13",
-   "close": 53.130001068115234,
-   "mtd_pct": 5.942172385974032,
+   "date": "2026-11-16",
+   "close": 51.25,
+   "mtd_pct": 2.1934166314101944,
    "url": "https://finance.yahoo.com/quote/CRWV"
   },
   "NBIS": {
    "name": "Nebius",
-   "date": "2026-11-13",
-   "close": 115.87999725341797,
-   "mtd_pct": -18.042295951872056,
+   "date": "2026-11-16",
+   "close": 109.68499755859375,
+   "mtd_pct": -22.423793739245113,
    "url": "https://finance.yahoo.com/quote/NBIS"
   },
   "IREN": {
    "name": "IREN",
-   "date": "2026-11-13",
-   "close": 18.170000076293945,
-   "mtd_pct": -17.48410672767411,
+   "date": "2026-11-16",
+   "close": 16.434999465942383,
+   "mtd_pct": -25.363310062294598,
    "url": "https://finance.yahoo.com/quote/IREN"
   }
  },
@@ -3981,15 +3981,15 @@
   {
    "name": "高收益債利差（全體代理）",
    "status": "neutral",
-   "value": "320bp",
-   "date": "2026-11-12",
+   "value": "323bp",
+   "date": "2026-11-13",
    "rule": "轉佳：回落 300bp 以下；警訊：一週擴大 25bp 以上。券商用 AI 專屬指數，此處為全體高收益，口徑不同"
   },
   {
    "name": "外資動向／新台幣",
-   "status": "neutral",
-   "value": "外資單日 +288 億、近 3 日 +274 億；匯率 5 日 +0.26",
-   "date": "2026-11-13",
+   "status": "warn",
+   "value": "外資單日 -702 億、近 3 日 -420 億；匯率 5 日 +0.26",
+   "date": "2026-11-16",
    "rule": "轉佳：匯率止貶且外資轉買；警訊：外資賣超且新台幣貶值"
   },
   {
