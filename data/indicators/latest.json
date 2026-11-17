@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-18T05:53+08:00",
+ "generated_at": "2026-11-18T06:14+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -1062,13 +1062,9 @@
   "T10YIE": {
    "label": "10 年期通膨預期",
    "unit": "%",
-   "date": "2026-11-16",
-   "value": 2.2,
+   "date": "2026-11-17",
+   "value": 2.21,
    "history": [
-    [
-     "2026-05-11",
-     2.47
-    ],
     [
      "2026-05-12",
      2.47
@@ -1584,6 +1580,10 @@
     [
      "2026-11-16",
      2.2
+    ],
+    [
+     "2026-11-17",
+     2.21
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/T10YIE"
@@ -3701,13 +3701,6 @@
    "close": 49.88999938964844,
    "mtd_pct": -0.5184489099094081,
    "url": "https://finance.yahoo.com/quote/CRWV"
-  },
-  "NBIS": {
-   "name": "Nebius",
-   "date": "2026-11-17",
-   "close": 106.03500366210938,
-   "mtd_pct": -25.005301563165226,
-   "url": "https://finance.yahoo.com/quote/NBIS"
   },
   "IREN": {
    "name": "IREN",
