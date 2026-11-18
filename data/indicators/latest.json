@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-18T23:54+08:00",
+ "generated_at": "2026-11-19T02:19+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -2120,13 +2120,9 @@
   "DBAA": {
    "label": "Baa 公司債殖利率",
    "unit": "%",
-   "date": "2026-11-16",
-   "value": 6.62,
+   "date": "2026-11-17",
+   "value": 6.63,
    "history": [
-    [
-     "2026-05-11",
-     6.07
-    ],
     [
      "2026-05-12",
      6.12
@@ -2642,6 +2638,10 @@
     [
      "2026-11-16",
      6.62
+    ],
+    [
+     "2026-11-17",
+     6.63
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/DBAA"
@@ -3702,22 +3702,22 @@
   "CRWV": {
    "name": "CoreWeave",
    "date": "2026-11-18",
-   "close": 47.11830139160156,
-   "mtd_pct": -6.045264291194274,
+   "close": 47.720001220703125,
+   "mtd_pct": -4.845464070268923,
    "url": "https://finance.yahoo.com/quote/CRWV"
   },
   "NBIS": {
    "name": "Nebius",
    "date": "2026-11-18",
-   "close": 105.94000244140625,
-   "mtd_pct": -25.072492468542706,
+   "close": 107.6500015258789,
+   "mtd_pct": -23.863072359727113,
    "url": "https://finance.yahoo.com/quote/NBIS"
   },
   "IREN": {
    "name": "IREN",
    "date": "2026-11-18",
-   "close": 15.255000114440918,
-   "mtd_pct": -30.722071765160173,
+   "close": 15.286100387573242,
+   "mtd_pct": -30.580835287023046,
    "url": "https://finance.yahoo.com/quote/IREN"
   }
  },
