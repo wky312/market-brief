@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-19T05:32+08:00",
+ "generated_at": "2026-11-19T06:14+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -1062,13 +1062,9 @@
   "T10YIE": {
    "label": "10 年期通膨預期",
    "unit": "%",
-   "date": "2026-11-17",
-   "value": 2.21,
+   "date": "2026-11-18",
+   "value": 2.19,
    "history": [
-    [
-     "2026-05-12",
-     2.47
-    ],
     [
      "2026-05-13",
      2.47
@@ -1584,6 +1580,10 @@
     [
      "2026-11-17",
      2.21
+    ],
+    [
+     "2026-11-18",
+     2.19
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/T10YIE"
@@ -4023,6 +4023,6 @@
   }
  ],
  "failures": [
-  "Polymarket 期中選舉：HTTPError 503 Server Error: Service Unavailable for url: https://gamma-api.polymarket.com/public-search?q=which+party+will+win+the"
+  "Polymarket 期中選舉：LookupError 找不到眾院控制權市場"
  ]
 }
