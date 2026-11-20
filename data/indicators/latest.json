@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-20T15:36+08:00",
+ "generated_at": "2026-11-20T23:43+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -1591,13 +1591,9 @@
   "BAMLH0A0HYM2": {
    "label": "美國高收益債利差（全體 OAS，AI 專屬指數的代理）",
    "unit": "%",
-   "date": "2026-11-18",
-   "value": 3.47,
+   "date": "2026-11-19",
+   "value": 3.52,
    "history": [
-    [
-     "2026-05-22",
-     2.74
-    ],
     [
      "2026-05-25",
      2.74
@@ -2113,6 +2109,10 @@
     [
      "2026-11-18",
      3.47
+    ],
+    [
+     "2026-11-19",
+     3.52
     ]
    ],
    "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
@@ -3705,23 +3705,23 @@
  "neocloud": {
   "CRWV": {
    "name": "CoreWeave",
-   "date": "2026-11-19",
-   "close": 44.90999984741211,
-   "mtd_pct": -10.448657066865286,
+   "date": "2026-11-20",
+   "close": 40.630001068115234,
+   "mtd_pct": -18.983051182662614,
    "url": "https://finance.yahoo.com/quote/CRWV"
   },
   "NBIS": {
    "name": "Nebius",
-   "date": "2026-11-19",
-   "close": 96.91999816894531,
-   "mtd_pct": -31.45201316406463,
+   "date": "2026-11-20",
+   "close": 87.5,
+   "mtd_pct": -38.114434982870414,
    "url": "https://finance.yahoo.com/quote/NBIS"
   },
   "IREN": {
    "name": "IREN",
-   "date": "2026-11-19",
-   "close": 14.40999984741211,
-   "mtd_pct": -34.55949342484449,
+   "date": "2026-11-20",
+   "close": 12.805000305175781,
+   "mtd_pct": -41.848319532340994,
    "url": "https://finance.yahoo.com/quote/IREN"
   }
  },
@@ -3992,9 +3992,9 @@
   },
   {
    "name": "高收益債利差（全體代理）",
-   "status": "neutral",
-   "value": "347bp",
-   "date": "2026-11-18",
+   "status": "warn",
+   "value": "352bp",
+   "date": "2026-11-19",
    "rule": "轉佳：回落 300bp 以下；警訊：一週擴大 25bp 以上。券商用 AI 專屬指數，此處為全體高收益，口徑不同"
   },
   {
