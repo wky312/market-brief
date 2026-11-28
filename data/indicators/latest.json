@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:43+08:00",
+ "generated_at": "2026-11-29T05:12+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3731,6 +3731,13 @@
   "url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html"
  },
  "neocloud": {
+  "CRWV": {
+   "name": "CoreWeave",
+   "date": "2026-11-27",
+   "close": 44.150001525878906,
+   "mtd_pct": -11.964107312945583,
+   "url": "https://finance.yahoo.com/quote/CRWV"
+  },
   "NBIS": {
    "name": "Nebius",
    "date": "2026-11-27",
