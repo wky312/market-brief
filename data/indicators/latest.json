@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:11+08:00",
+ "generated_at": "2026-12-02T19:59+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3652,14 +3652,14 @@
   "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
  },
  "flows": {
-  "date": "2026-12-01",
-  "foreign_day": 17.60685646,
-  "trust_day": 245.83825888,
-  "foreign_month": 17.60685646,
-  "trust_month": 245.83825888,
-  "month_days": 1,
-  "trust_streak": 6,
-  "foreign_last3": 64.19274836000004,
+  "date": "2026-12-02",
+  "foreign_day": -2.67118057,
+  "trust_day": 49.14085686,
+  "foreign_month": 14.935675889999999,
+  "trust_month": 294.97911574,
+  "month_days": 2,
+  "trust_streak": 7,
+  "foreign_last3": 357.80223419000004,
   "url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html"
  },
  "neocloud": {
@@ -3959,9 +3959,9 @@
   },
   {
    "name": "外資動向／新台幣",
-   "status": "good",
-   "value": "外資單日 +18 億、近 3 日 +64 億；匯率 5 日 -0.11",
-   "date": "2026-12-01",
+   "status": "neutral",
+   "value": "外資單日 -3 億、近 3 日 +358 億；匯率 5 日 -0.11",
+   "date": "2026-12-02",
    "rule": "轉佳：匯率止貶且外資轉買；警訊：外資賣超且新台幣貶值"
   },
   {
