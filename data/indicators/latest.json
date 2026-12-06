@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:12+08:00",
+ "generated_at": "2026-12-06T15:57+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3680,13 +3680,6 @@
    "close": 101.6500015258789,
    "mtd_pct": -1.920106016488743,
    "url": "https://finance.yahoo.com/quote/NBIS"
-  },
-  "IREN": {
-   "name": "IREN",
-   "date": "2026-12-04",
-   "close": 14.479999542236328,
-   "mtd_pct": -8.23827764723345,
-   "url": "https://finance.yahoo.com/quote/IREN"
   }
  },
  "csp": {
