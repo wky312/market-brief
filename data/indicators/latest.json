@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:13+08:00",
+ "generated_at": "2026-12-07T16:44+08:00",
  "fred": {
   "DGS10": {
    "label": "美國 10 年期公債殖利率",
@@ -3468,13 +3468,13 @@
  },
  "taiex": {
   "label": "加權指數",
-  "date": "2026-12-04",
-  "value": 40963.46,
+  "date": "2026-12-07",
+  "value": 38886.28,
   "high": {
    "date": "2026-10-06",
    "value": 49822.55
   },
-  "drawdown_pct": -17.781285783244737,
+  "drawdown_pct": -21.950442119080627,
   "history": [
    [
     "2026-10-01",
@@ -3651,19 +3651,23 @@
    [
     "2026-12-04",
     40963.46
+   ],
+   [
+    "2026-12-07",
+    38886.28
    ]
   ],
   "url": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
  },
  "flows": {
-  "date": "2026-12-04",
-  "foreign_day": -412.18359239,
-  "trust_day": 74.05251221,
-  "foreign_month": -34.040981749999986,
-  "trust_month": 459.99486186,
-  "month_days": 4,
-  "trust_streak": 9,
-  "foreign_last3": -51.64783820999998,
+  "date": "2026-12-07",
+  "foreign_day": -107.07134361,
+  "trust_day": -67.78584345,
+  "foreign_month": -141.11232535999997,
+  "trust_month": 392.20901841,
+  "month_days": 5,
+  "trust_streak": 0,
+  "foreign_last3": -156.04800124999997,
   "url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html"
  },
  "neocloud": {
@@ -3964,8 +3968,8 @@
   {
    "name": "外資動向／新台幣",
    "status": "neutral",
-   "value": "外資單日 -412 億、近 3 日 -52 億；匯率 5 日 -0.11",
-   "date": "2026-12-04",
+   "value": "外資單日 -107 億、近 3 日 -156 億；匯率 5 日 -0.11",
+   "date": "2026-12-07",
    "rule": "轉佳：匯率止貶且外資轉買；警訊：外資賣超且新台幣貶值"
   },
   {
