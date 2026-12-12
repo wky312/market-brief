@@ -8,11 +8,11 @@ name: daily-collect
 # 人工做的週報（頁面沒有 auto-weekly 標記）不會被覆蓋。
 # 需要 secrets：SEC_CONTACT（SEC 要求的聯絡 email）、VERCEL_TOKEN（沒設就只收集、不部署）。
 on:
-  schedule:
+  schedule: # 2026-12-12 改為每天一次（台北時間每天 08:30）
     - cron: '30 0 * * *'
-    - cron: '30 6 * * *'
-    - cron: '30 9 * * *'
-    - cron: '30 13 * * *'
+    # - cron: '30 6 * * *'
+    # - cron: '30 9 * * *'
+    # - cron: '30 13 * * *'
   workflow_dispatch:
   push:
     paths:
